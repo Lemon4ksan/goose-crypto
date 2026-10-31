@@ -70,7 +70,7 @@ language, written in Goose: a foundation for cryptography.
 ```goose
 import std;
 import gslib from "SorinS/gslib@v0.1";   // or a path to gslib.git
-import gslib.bignum;
+import gslib.crypto.bignum;
 
 fn main() {
     let a, ok = bignum::parse("123456789012345678901234567890");
@@ -83,8 +83,8 @@ fn main() {
 
 ```goose
 import gslib from "SorinS/gslib@v0.1";   // or a path to gslib.git
-import gslib.bignum;
-import gslib.bignum.x25519;
+import gslib.crypto.bignum;
+import gslib.crypto.bignum.x25519;
 
 let sk, pk = bignum::x25519_keypair();
 let secret, ok = bignum::x25519_shared(sk, peer_pk);   // ok is false for a low-order peer
@@ -92,9 +92,9 @@ let secret, ok = bignum::x25519_shared(sk, peer_pk);   // ok is false for a low-
 
 ```goose
 import gslib from "SorinS/gslib@v0.1";   // or a path to gslib.git
-import gslib.bignum;
-import gslib.bignum.rsa;
-import gslib.bignum.gcm;
+import gslib.crypto.bignum;
+import gslib.crypto.bignum.rsa;
+import gslib.crypto.bignum.gcm;
 
 let key = bignum::rsa_generate(2048);
 let pub = bignum::rsa_public(key);
@@ -109,10 +109,10 @@ let opened, ok2 = bignum::aes_gcm_open(key32, nonce12, aad, sealed);  // ok2 fal
 
 ```goose
 import gslib from "SorinS/gslib@v0.1";   // or a path to gslib.git
-import gslib.bignum;
-import gslib.bignum.ec;
-import gslib.bignum.ed25519;
-import gslib.bignum.hmac;
+import gslib.crypto.bignum;
+import gslib.crypto.bignum.ec;
+import gslib.crypto.bignum.ed25519;
+import gslib.crypto.bignum.hmac;
 
 let c = bignum::p256();                                  // or bignum::p384()
 let sk, pk = bignum::ec_keypair(c);                      // pk is 04 || x || y

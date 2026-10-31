@@ -11,11 +11,11 @@
 namespace bignum;
 
 import std;
-import bignum.ct;
-import bignum.mont;
-import bignum.sha512;
-import bignum.x25519;
-import bignum.entropy;
+import crypto.bignum.ct;
+import crypto.bignum.mont;
+import crypto.bignum.sha512;
+import crypto.bignum.x25519;
+import crypto.bignum.entropy;
 
 struct EdPoint { x: Fe, y: Fe, z: Fe, t: Fe }
 

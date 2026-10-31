@@ -1,9 +1,9 @@
 // bignum.ct against BigInt, on random fixed-width operands and the values
 // at the edges of a width (0, 1, m - 1, all ones).
 import std;
-import gslib from "../..";
-import gslib.bignum;
-import gslib.bignum.ct;
+import gslib from "../../..";
+import gslib.crypto.bignum;
+import gslib.crypto.bignum.ct;
 
 var failures = 0;
 var checks = 0;

@@ -16,15 +16,15 @@
 namespace bignum;
 
 import std;
-import bignum.ct;
-import bignum.sha3;
-import bignum.hmac;
-import bignum.gcm;
-import bignum.chacha20;
-import bignum.x25519;
-import bignum.ec;
-import bignum.mlkem;
-import bignum.entropy;
+import crypto.bignum.ct;
+import crypto.bignum.sha3;
+import crypto.bignum.hmac;
+import crypto.bignum.gcm;
+import crypto.bignum.chacha20;
+import crypto.bignum.x25519;
+import crypto.bignum.ec;
+import crypto.bignum.mlkem;
+import crypto.bignum.entropy;
 
 let HPKE_MODE_BASE: i64 = 0;
 let HPKE_MODE_PSK: i64 = 1;

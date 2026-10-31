@@ -4,8 +4,8 @@
 //   goose build examples/bench.goose && examples/bench
 import std;
 import os;
-import gslib from "../..";
-import gslib.bignum;
+import gslib from "../../..";
+import gslib.crypto.bignum;
 
 fn random_limbs(r: rng&, n: i64) -> u32[>..] {
     var out: u32[>..] = [];

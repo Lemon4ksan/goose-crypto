@@ -4,14 +4,14 @@
 // byte as the RFC prints them, open again to the same plaintext, and fail
 // when changed. Values come from vectors/rfc8448.txt (scripts/rfc8448.py).
 import std;
-import gslib from "../..";
-import gslib.tls;
-import gslib.bignum;
-import gslib.asn1;
-import gslib.x509;
-import gslib.tls.schedule;
-import gslib.tls.record;
-import gslib.bignum.x25519;
+import gslib from "../../..";
+import gslib.crypto.tls;
+import gslib.crypto.bignum;
+import gslib.encoding.asn1;
+import gslib.crypto.x509;
+import gslib.crypto.tls.schedule;
+import gslib.crypto.tls.record;
+import gslib.crypto.bignum.x25519;
 
 var failures = 0;
 var checks = 0;

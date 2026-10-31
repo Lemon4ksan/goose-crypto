@@ -11,8 +11,8 @@
 namespace x509;
 
 import std;
-import x509;
-import asn1;
+import crypto.x509;
+import encoding.asn1;
 
 // Revocation reasons (CRLReason).
 let REASON_UNSPECIFIED: i64 = 0;

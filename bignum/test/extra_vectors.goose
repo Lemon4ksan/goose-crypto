@@ -5,13 +5,13 @@
 // key, OAEP over SHA-1, SHA-2 and SHA-3 and PKCS #1 v1.5 encryption,
 // decrypted by openssl, with malformed padding refused.
 import std;
-import gslib from "../..";
-import gslib.bignum;
-import gslib.bignum.chacha20;
-import gslib.bignum.sha3;
-import gslib.bignum.sha512;
-import gslib.bignum.ed25519;
-import gslib.bignum.rsa;
+import gslib from "../../..";
+import gslib.crypto.bignum;
+import gslib.crypto.bignum.chacha20;
+import gslib.crypto.bignum.sha3;
+import gslib.crypto.bignum.sha512;
+import gslib.crypto.bignum.ed25519;
+import gslib.crypto.bignum.rsa;
 
 var failures = 0;
 var checks = 0;

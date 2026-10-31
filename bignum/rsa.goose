@@ -25,12 +25,12 @@
 namespace bignum;
 
 import std;
-import bignum;
-import bignum.ct;
-import bignum.mont;
-import bignum.sha256;
-import bignum.hmac;
-import bignum.entropy;
+import crypto.bignum;
+import crypto.bignum.ct;
+import crypto.bignum.mont;
+import crypto.bignum.sha256;
+import crypto.bignum.hmac;
+import crypto.bignum.entropy;
 
 // Little-endian limbs, normalized: n, p and q have no zero top limb, and
 // each exponent and qinv is padded to its modulus' width (d to n's, dp and

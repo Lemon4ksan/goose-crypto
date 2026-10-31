@@ -15,9 +15,9 @@
 namespace bignum;
 
 import std;
-import bignum.ct;
-import bignum.sha3;
-import bignum.entropy;
+import crypto.bignum.ct;
+import crypto.bignum.sha3;
+import crypto.bignum.entropy;
 
 let MLDSA_Q: u32 = 8380417;
 let MLDSA_QINV_NEG: u32 = 4236238847;          // -q^-1 mod 2^32

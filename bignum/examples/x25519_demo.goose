@@ -5,10 +5,10 @@
 //   goose examples/x25519_demo.goose
 import std;
 import os;
-import gslib from "../..";
-import gslib.bignum;
-import gslib.bignum.x25519;
-import gslib.bignum.ct;
+import gslib from "../../..";
+import gslib.crypto.bignum;
+import gslib.crypto.bignum.x25519;
+import gslib.crypto.bignum.ct;
 
 fn hex(b: const u8[:]) -> u8[>..] {
     var out: u8[>..] = [];

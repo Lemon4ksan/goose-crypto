@@ -5,8 +5,8 @@
 //   goose examples/factorial.goose -- 5000
 import std;
 import os;
-import gslib from "../..";
-import gslib.bignum;
+import gslib from "../../..";
+import gslib.crypto.bignum;
 
 // The product of xs by binary splitting, so the multiplies are balanced
 // and the large ones go through Karatsuba. Bottom-up: neighbours pair

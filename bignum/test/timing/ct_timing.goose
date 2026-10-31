@@ -17,14 +17,14 @@
 import std;
 import os;
 import math;
-import gslib from "../../..";
-import gslib.bignum;
-import gslib.bignum.ct;
-import gslib.bignum.mont;
-import gslib.bignum.rsa;
-import gslib.bignum.x25519;
-import gslib.bignum.ec;
-import gslib.bignum.ed25519;
+import gslib from "../../../..";
+import gslib.crypto.bignum;
+import gslib.crypto.bignum.ct;
+import gslib.crypto.bignum.mont;
+import gslib.crypto.bignum.rsa;
+import gslib.crypto.bignum.x25519;
+import gslib.crypto.bignum.ec;
+import gslib.crypto.bignum.ed25519;
 
 let LIMIT = 10.0;
 

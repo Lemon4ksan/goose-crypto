@@ -1,10 +1,10 @@
 // The name forms' subtree matching in x509.constraints, at its edges.
 import std;
-import gslib from "../..";
-import gslib.x509;
-import gslib.asn1;
-import gslib.bignum;
-import gslib.x509.constraints;
+import gslib from "../../..";
+import gslib.crypto.x509;
+import gslib.encoding.asn1;
+import gslib.crypto.bignum;
+import gslib.crypto.x509.constraints;
 
 var failures = 0;
 var checks = 0;

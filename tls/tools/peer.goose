@@ -27,14 +27,14 @@
 // replaces), a TLS 1.3 one in TLS 1.3's.
 import std;
 import os;
-import gslib from "../..";
-import gslib.tls;
-import gslib.bignum;
-import gslib.asn1;
-import gslib.x509;
-import gslib.tls.handshake;
-import gslib.tls.session;
-import gslib.x509.pool;
+import gslib from "../../..";
+import gslib.crypto.tls;
+import gslib.crypto.bignum;
+import gslib.encoding.asn1;
+import gslib.crypto.x509;
+import gslib.crypto.tls.handshake;
+import gslib.crypto.tls.session;
+import gslib.crypto.x509.pool;
 
 fn hex(b: const u8[:]) -> u8[>..] {
     var o: u8[>..] = [];

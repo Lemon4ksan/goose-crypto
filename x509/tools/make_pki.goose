@@ -11,12 +11,12 @@
 //   goose tools/make_pki.goose -- <dir> <intermediate-key.der>
 import std;
 import os;
-import gslib from "../..";
-import gslib.x509;
-import gslib.asn1;
-import gslib.bignum;
-import gslib.x509.keys;
-import gslib.x509.create;
+import gslib from "../../..";
+import gslib.crypto.x509;
+import gslib.encoding.asn1;
+import gslib.crypto.bignum;
+import gslib.crypto.x509.keys;
+import gslib.crypto.x509.create;
 
 fn save(dir: const u8[:], name: const u8[:], label: const u8[:], der: const u8[:]) {
     var pem: u8[>..] = [];

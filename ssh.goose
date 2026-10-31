@@ -9,9 +9,9 @@
 namespace ssh;
 
 import std;
-import bignum;
-import asn1;
-import x509;
+import crypto.bignum;
+import encoding.asn1;
+import crypto.x509;
 
 // Message numbers (RFC 4250 §4.1).
 let MSG_DISCONNECT: u8 = 1;

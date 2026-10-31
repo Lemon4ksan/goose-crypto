@@ -7,13 +7,13 @@
 // key must sign a certificate here that checks, and TLS signatures under
 // its scheme.
 import std;
-import gslib from "../..";
-import gslib.x509;
-import gslib.asn1;
-import gslib.bignum;
-import gslib.x509.keys;
-import gslib.x509.create;
-import gslib.x509.verify;
+import gslib from "../../..";
+import gslib.crypto.x509;
+import gslib.encoding.asn1;
+import gslib.crypto.bignum;
+import gslib.crypto.x509.keys;
+import gslib.crypto.x509.create;
+import gslib.crypto.x509.verify;
 
 var failures = 0;
 var checks = 0;

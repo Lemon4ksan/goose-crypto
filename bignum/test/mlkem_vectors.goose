@@ -5,9 +5,9 @@
 // openssl gives. Then encapsulation here, round trips, and malformed keys
 // and ciphertexts.
 import std;
-import gslib from "../..";
-import gslib.bignum;
-import gslib.bignum.mlkem;
+import gslib from "../../..";
+import gslib.crypto.bignum;
+import gslib.crypto.bignum.mlkem;
 
 var failures = 0;
 var checks = 0;

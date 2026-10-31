@@ -12,8 +12,8 @@ namespace x509;
 
 import std;
 import os;
-import x509;
-import asn1;
+import crypto.x509;
+import encoding.asn1;
 
 let POOL_MAX: i64 = 4096;
 

@@ -11,13 +11,13 @@
 // binder must fail the handshake. A client that verifies must offer only a
 // session that was verified and whose chain its roots still accept.
 import std;
-import gslib from "../..";
-import gslib.tls;
-import gslib.bignum;
-import gslib.asn1;
-import gslib.x509;
-import gslib.tls.handshake;
-import gslib.tls.session;
+import gslib from "../../..";
+import gslib.crypto.tls;
+import gslib.crypto.bignum;
+import gslib.encoding.asn1;
+import gslib.crypto.x509;
+import gslib.crypto.tls.handshake;
+import gslib.crypto.tls.session;
 
 var failures = 0;
 var checks = 0;

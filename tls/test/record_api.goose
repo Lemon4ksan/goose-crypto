@@ -5,13 +5,13 @@
 // records at their boundaries: every short length, the longest padding,
 // and padding or MACs that are wrong.
 import std;
-import gslib from "../..";
-import gslib.tls;
-import gslib.bignum;
-import gslib.asn1;
-import gslib.x509;
-import gslib.tls.schedule;
-import gslib.tls.record;
+import gslib from "../../..";
+import gslib.crypto.tls;
+import gslib.crypto.bignum;
+import gslib.encoding.asn1;
+import gslib.crypto.x509;
+import gslib.crypto.tls.schedule;
+import gslib.crypto.tls.record;
 
 var failures = 0;
 var checks = 0;

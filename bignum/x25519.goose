@@ -9,8 +9,8 @@
 namespace bignum;
 
 import std;
-import bignum.ct;
-import bignum.entropy;
+import crypto.bignum.ct;
+import crypto.bignum.entropy;
 
 struct Fe { v: i64[10] }
 

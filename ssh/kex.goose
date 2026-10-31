@@ -9,16 +9,16 @@
 namespace ssh;
 
 import std;
-import ssh;
-import bignum;
-import bignum.x25519;
-import bignum.ec;
-import bignum.mlkem;
-import bignum.hmac;
-import bignum.ffdh;
-import bignum.entropy;
-import x509;
-import ssh.keys;
+import crypto.ssh;
+import crypto.bignum;
+import crypto.bignum.x25519;
+import crypto.bignum.ec;
+import crypto.bignum.mlkem;
+import crypto.bignum.hmac;
+import crypto.bignum.ffdh;
+import crypto.bignum.entropy;
+import crypto.x509;
+import crypto.ssh.keys;
 
 // Go's default key exchanges, in its order, and all this package takes.
 let KEX_DEFAULT: const u8[:] = "mlkem768x25519-sha256,curve25519-sha256,curve25519-sha256@libssh.org,ecdh-sha2-nistp256,ecdh-sha2-nistp384,ecdh-sha2-nistp521,diffie-hellman-group14-sha256,diffie-hellman-group14-sha1";

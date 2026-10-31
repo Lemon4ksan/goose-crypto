@@ -8,13 +8,13 @@
 // main, which goose_init runs.
 
 import std;
-import gslib from "../../..";
-import gslib.bignum;
-import gslib.bignum.mont;
-import gslib.bignum.rsa;
-import gslib.bignum.x25519;
-import gslib.bignum.ec;
-import gslib.bignum.ed25519;
+import gslib from "../../../..";
+import gslib.crypto.bignum;
+import gslib.crypto.bignum.mont;
+import gslib.crypto.bignum.rsa;
+import gslib.crypto.bignum.x25519;
+import gslib.crypto.bignum.ec;
+import gslib.crypto.bignum.ed25519;
 
 var rsa_key = bignum::RsaPrivateKey { n: [], e: [], d: [], p: [], q: [], dp: [], dq: [], qinv: [] };
 var m512: u32[..16] = [];           // an odd 512-bit modulus, with its R^2 and -1/m

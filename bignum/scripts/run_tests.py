@@ -26,7 +26,7 @@ EXAMPLE_ARGS = {"pi_digits": ["500"], "factorial": ["1000"], "rsa_demo": ["1024"
 
 def find_goose(arg):
     for cand in [arg, os.environ.get("GOOSE"), shutil.which("goose"),
-                 os.path.join(ROOT, "..", "..", "goose.git", "build", "goose")]:
+                 os.path.join(ROOT, "..", "..", "..", "goose.git", "build", "goose")]:
         if cand and os.path.isfile(cand):
             return cand
     sys.exit("no goose compiler found: pass --goose or set GOOSE")

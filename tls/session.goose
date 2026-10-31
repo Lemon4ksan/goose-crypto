@@ -8,9 +8,9 @@
 namespace tls;
 
 import std;
-import tls;
-import bignum;
-import bignum.chacha20;
+import crypto.tls;
+import crypto.bignum;
+import crypto.bignum.chacha20;
 
 // Tickets live at most seven days (§4.6.1), and so do sessions.
 let MAX_TICKET_LIFETIME: i64 = 604800;

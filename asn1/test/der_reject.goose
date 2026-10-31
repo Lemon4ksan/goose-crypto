@@ -5,8 +5,8 @@
 // and strings outside their character sets. Then the writer's encodings
 // of edge values.
 import std;
-import gslib from "../..";
-import gslib.asn1;
+import gslib from "../../..";
+import gslib.encoding.asn1;
 
 var failures = 0;
 var checks = 0;

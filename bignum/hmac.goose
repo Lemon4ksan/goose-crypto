@@ -8,13 +8,13 @@
 namespace bignum;
 
 import std;
-import bignum.sha256;
-import bignum.sha512;
-import bignum.sha1;
-import bignum.sha3;
-import bignum.md5;
-import bignum.blake2;
-import bignum.ct;
+import crypto.bignum.sha256;
+import crypto.bignum.sha512;
+import crypto.bignum.sha1;
+import crypto.bignum.sha3;
+import crypto.bignum.md5;
+import crypto.bignum.blake2;
+import crypto.bignum.ct;
 
 let HASH_MD5: i64 = 128;
 let HASH_SHA1: i64 = 160;

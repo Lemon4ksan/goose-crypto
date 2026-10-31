@@ -16,7 +16,7 @@
 namespace ssh;
 
 import std;
-import ssh;
+import crypto.ssh;
 
 let SFTP_VERSION: u32 = 3;
 let SFTP_MAX_PACKET: i64 = 262144;     // a packet's bytes after its length field, at most (OpenSSH's SFTP_MAX_MSG_LENGTH)

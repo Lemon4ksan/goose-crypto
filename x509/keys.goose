@@ -14,16 +14,16 @@
 namespace x509;
 
 import std;
-import x509;
-import asn1;
-import bignum;
-import bignum.rsa;
-import bignum.ec;
-import bignum.ed25519;
-import bignum.mldsa;
-import bignum.dsa;
-import bignum.hmac;
-import bignum.entropy;
+import crypto.x509;
+import encoding.asn1;
+import crypto.bignum;
+import crypto.bignum.rsa;
+import crypto.bignum.ec;
+import crypto.bignum.ed25519;
+import crypto.bignum.mldsa;
+import crypto.bignum.dsa;
+import crypto.bignum.hmac;
+import crypto.bignum.entropy;
 
 // A private key of one of the KEY_* types: an EC scalar (big-endian, the
 // curve's length), an Ed25519 or ML-DSA seed, a DSA key, or an RSA key.

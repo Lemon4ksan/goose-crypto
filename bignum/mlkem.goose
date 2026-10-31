@@ -11,9 +11,9 @@
 namespace bignum;
 
 import std;
-import bignum.ct;
-import bignum.sha3;
-import bignum.entropy;
+import crypto.bignum.ct;
+import crypto.bignum.sha3;
+import crypto.bignum.entropy;
 
 let MLKEM_Q: u32 = 3329;
 

@@ -6,13 +6,13 @@
 // - every key exchange gives both sides the same K, and the derived keys
 //   are as long as asked and differ by letter.
 import std;
-import gslib from "../..";
-import gslib.ssh;
-import gslib.bignum;
-import gslib.asn1;
-import gslib.x509;
-import gslib.ssh.cipher;
-import gslib.ssh.kex;
+import gslib from "../../..";
+import gslib.crypto.ssh;
+import gslib.crypto.bignum;
+import gslib.encoding.asn1;
+import gslib.crypto.x509;
+import gslib.crypto.ssh.cipher;
+import gslib.crypto.ssh.kex;
 
 var failures = 0;
 var checks = 0;

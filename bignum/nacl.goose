@@ -7,14 +7,14 @@
 namespace bignum;
 
 import std;
-import bignum.ct;
-import bignum.salsa20;
-import bignum.chacha20;
-import bignum.x25519;
-import bignum.ed25519;
-import bignum.blake2;
-import bignum.hmac;
-import bignum.entropy;
+import crypto.bignum.ct;
+import crypto.bignum.salsa20;
+import crypto.bignum.chacha20;
+import crypto.bignum.x25519;
+import crypto.bignum.ed25519;
+import crypto.bignum.blake2;
+import crypto.bignum.hmac;
+import crypto.bignum.entropy;
 
 let SECRETBOX_OVERHEAD: i64 = 16;
 let BOX_ANONYMOUS_OVERHEAD: i64 = 48;

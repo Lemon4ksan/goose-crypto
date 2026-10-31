@@ -18,16 +18,16 @@
 namespace tls;
 
 import std;
-import tls;
-import tls.schedule;
-import tls.record;
-import tls.session;
-import tls.handshake;
-import bignum;
-import bignum.rsa;
-import asn1;
-import x509;
-import x509.keys;
+import crypto.tls;
+import crypto.tls.schedule;
+import crypto.tls.record;
+import crypto.tls.session;
+import crypto.tls.handshake;
+import crypto.bignum;
+import crypto.bignum.rsa;
+import encoding.asn1;
+import crypto.x509;
+import crypto.x509.keys;
 
 // The end of a TLS 1.3 server's random when it negotiates TLS 1.2, and
 // TLS 1.1 or below (RFC 8446 §4.1.3): "DOWNGRD" and 1 or 0.

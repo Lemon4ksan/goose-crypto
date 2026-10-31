@@ -4,9 +4,9 @@
 // opened again after flipping a bit of the tag, the ciphertext, the AAD or
 // the nonce, which must fail and leave nothing behind.
 import std;
-import gslib from "../..";
-import gslib.bignum;
-import gslib.bignum.gcm;
+import gslib from "../../..";
+import gslib.crypto.bignum;
+import gslib.crypto.bignum.gcm;
 
 var failures = 0;
 var checks = 0;

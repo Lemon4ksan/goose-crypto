@@ -15,14 +15,14 @@
 namespace ssh;
 
 import std;
-import ssh;
-import bignum;
-import bignum.aes;
-import bignum.gcm;
-import bignum.chacha20;
-import bignum.hmac;
-import bignum.ct;
-import bignum.entropy;
+import crypto.ssh;
+import crypto.bignum;
+import crypto.bignum.aes;
+import crypto.bignum.gcm;
+import crypto.bignum.chacha20;
+import crypto.bignum.hmac;
+import crypto.bignum.ct;
+import crypto.bignum.entropy;
 
 let CIPHER_NONE: i64 = 0;
 let CIPHER_CHACHA20_POLY1305: i64 = 1;

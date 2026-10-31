@@ -7,10 +7,10 @@
 namespace bignum;
 
 import std;
-import bignum.ct;
-import bignum.blowfish;
-import bignum.sha512;
-import bignum.entropy;
+import crypto.bignum.ct;
+import crypto.bignum.blowfish;
+import crypto.bignum.sha512;
+import crypto.bignum.entropy;
 
 let BCRYPT_MIN_COST: i64 = 4;
 let BCRYPT_MAX_COST: i64 = 31;

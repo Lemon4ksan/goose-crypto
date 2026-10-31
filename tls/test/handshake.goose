@@ -5,13 +5,13 @@
 // close_notify, and the failures a client must report: an untrusted root,
 // a wrong name, a changed record, no common suite or group.
 import std;
-import gslib from "../..";
-import gslib.tls;
-import gslib.bignum;
-import gslib.asn1;
-import gslib.x509;
-import gslib.tls.handshake;
-import gslib.x509.pool;
+import gslib from "../../..";
+import gslib.crypto.tls;
+import gslib.crypto.bignum;
+import gslib.encoding.asn1;
+import gslib.crypto.x509;
+import gslib.crypto.tls.handshake;
+import gslib.crypto.x509.pool;
 
 var failures = 0;
 var checks = 0;

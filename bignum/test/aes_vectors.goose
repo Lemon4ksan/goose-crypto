@@ -3,9 +3,9 @@
 // and decryption at each key size, and CTR mode, including counters that
 // carry across words and wrap the whole block.
 import std;
-import gslib from "../..";
-import gslib.bignum;
-import gslib.bignum.aes;
+import gslib from "../../..";
+import gslib.crypto.bignum;
+import gslib.crypto.bignum.aes;
 
 var failures = 0;
 var checks = 0;

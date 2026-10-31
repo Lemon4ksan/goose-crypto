@@ -5,12 +5,12 @@
 //   goose tools/roots.goose
 import std;
 import os;
-import gslib from "../..";
-import gslib.x509;
-import gslib.asn1;
-import gslib.bignum;
-import gslib.bignum.hmac;
-import gslib.x509.pool;
+import gslib from "../../..";
+import gslib.crypto.x509;
+import gslib.encoding.asn1;
+import gslib.crypto.bignum;
+import gslib.crypto.bignum.hmac;
+import gslib.crypto.x509.pool;
 
 fn main() {
     let p, ok = x509::load_system_roots();

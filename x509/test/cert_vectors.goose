@@ -6,12 +6,12 @@
 // `openssl verify` agreed (pass or fail) when the vectors were made; the
 // RFC 8448 server's CertificateVerify must verify under its certificate.
 import std;
-import gslib from "../..";
-import gslib.x509;
-import gslib.asn1;
-import gslib.bignum;
-import gslib.x509.verify;
-import gslib.x509.crl;
+import gslib from "../../..";
+import gslib.crypto.x509;
+import gslib.encoding.asn1;
+import gslib.crypto.bignum;
+import gslib.crypto.x509.verify;
+import gslib.crypto.x509.crl;
 
 var failures = 0;
 var checks = 0;

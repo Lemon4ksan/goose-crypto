@@ -14,21 +14,21 @@
 
 import std;
 import os;
-import gslib from "../../..";
-import gslib.bignum;
-import gslib.bignum.gcm;
-import gslib.bignum.chacha20;
-import gslib.bignum.modes;
-import gslib.bignum.hmac;
-import gslib.bignum.ec;
-import gslib.bignum.ed25519;
-import gslib.bignum.x25519;
-import gslib.bignum.rsa;
-import gslib.bignum.dsa;
-import gslib.bignum.mlkem;
-import gslib.bignum.mldsa;
-import gslib.bignum.kdf;
-import gslib.bignum.aes;
+import gslib from "../../../..";
+import gslib.crypto.bignum;
+import gslib.crypto.bignum.gcm;
+import gslib.crypto.bignum.chacha20;
+import gslib.crypto.bignum.modes;
+import gslib.crypto.bignum.hmac;
+import gslib.crypto.bignum.ec;
+import gslib.crypto.bignum.ed25519;
+import gslib.crypto.bignum.x25519;
+import gslib.crypto.bignum.rsa;
+import gslib.crypto.bignum.dsa;
+import gslib.crypto.bignum.mlkem;
+import gslib.crypto.bignum.mldsa;
+import gslib.crypto.bignum.kdf;
+import gslib.crypto.bignum.aes;
 
 var valid_ok = 0;
 var valid_bad = 0;

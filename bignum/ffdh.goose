@@ -7,10 +7,10 @@
 namespace bignum;
 
 import std;
-import bignum;
-import bignum.mont;
-import bignum.ct;
-import bignum.entropy;
+import crypto.bignum;
+import crypto.bignum.mont;
+import crypto.bignum.ct;
+import crypto.bignum.entropy;
 
 // The primes, from RFC 3526's formula 2^n - 2^(n-64) - 1 + 2^64 *
 // (floor(2^(n-130) pi) + offset): group 14 (2048 bits), 15 (3072), 16 (4096).

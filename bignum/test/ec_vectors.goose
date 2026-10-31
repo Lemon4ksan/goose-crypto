@@ -5,9 +5,9 @@
 // and fail when anything changes. Then points that are not on the curve,
 // or not encoded right, and scalars out of range.
 import std;
-import gslib from "../..";
-import gslib.bignum;
-import gslib.bignum.ec;
+import gslib from "../../..";
+import gslib.crypto.bignum;
+import gslib.crypto.bignum.ec;
 
 var failures = 0;
 var checks = 0;

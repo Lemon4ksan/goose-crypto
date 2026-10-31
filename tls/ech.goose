@@ -13,12 +13,12 @@
 namespace tls;
 
 import std;
-import tls;
-import tls.schedule;
-import tls.record;
-import bignum;
-import bignum.hmac;
-import bignum.hpke;
+import crypto.tls;
+import crypto.tls.schedule;
+import crypto.tls.record;
+import crypto.bignum;
+import crypto.bignum.hmac;
+import crypto.bignum.hpke;
 
 let EXT_ENCRYPTED_CLIENT_HELLO: u16 = 0xfe0d;
 let EXT_ECH_OUTER_EXTENSIONS: u16 = 0xfd00;
