@@ -4,10 +4,10 @@
 // natively and sets each line against openssl's figure for the same
 // operation. A name given as an argument runs only the lines it prefixes.
 //
-//   goose build -o speed examples/speed.goose && ./speed [prefix]
+//   goose build -o speed examples/bignum/speed.goose && ./speed [prefix]
 import std;
 import os;
-import gslib from "../../..";
+import gslib from "../..";
 import gslib.crypto.bignum;
 import gslib.crypto.bignum.md5;
 import gslib.crypto.bignum.sha1;
@@ -31,7 +31,7 @@ import gslib.crypto.bignum.kdf;
 import gslib.crypto.bignum.argon2;
 
 let SECS: f64 = 0.5;
-let BUF: i64 = 16384;
+let BUF:  i64 = 16384;
 
 var only: u8[>..] = [];
 

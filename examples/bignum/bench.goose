@@ -1,10 +1,10 @@
 // Timings: schoolbook against Karatsuba multiplication by operand size
 // (to place KARATSUBA_MIN), and a few whole computations.
 //
-//   goose build examples/bench.goose && examples/bench
+//   goose build examples/bignum/bench.goose && examples/bignum/bench
 import std;
 import os;
-import gslib from "../../..";
+import gslib from "../..";
 import gslib.crypto.bignum;
 
 fn random_limbs(r: rng&, n: i64) -> u32[>..] {

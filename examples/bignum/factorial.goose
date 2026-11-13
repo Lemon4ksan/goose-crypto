@@ -2,10 +2,10 @@
 // through a different road: the product of the primes' powers in it
 // (Legendre's formula), multiplied by binary splitting.
 //
-//   goose examples/factorial.goose -- 5000
+//   goose examples/bignum/factorial.goose -- 5000
 import std;
 import os;
-import gslib from "../../..";
+import gslib from "../..";
 import gslib.crypto.bignum;
 
 // The product of xs by binary splitting, so the multiplies are balanced
@@ -14,12 +14,12 @@ import gslib.crypto.bignum;
 // resizable), so a level is one limb array and where each number starts.
 fn product(xs: const u32[:]) -> bignum::BigInt {
     var acc = bignum::zero();
-    var level: u32[>..] = [];
+    var level:  u32[>..] = [];
     var starts: i64[>..] = [];
     for x in xs { starts.push(level.len); level.push(x); }
     starts.push(level.len);
     while starts.len > 2 {
-        var next: u32[>..] = [];
+        var next:    u32[>..] = [];
         var nstarts: i64[>..] = [];
         var i = 0;
         while i + 1 < starts.len {

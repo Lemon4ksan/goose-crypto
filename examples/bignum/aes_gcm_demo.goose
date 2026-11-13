@@ -1,10 +1,10 @@
 // AES-256-GCM: seal a message with associated data, open it, see a
 // tampered copy refused, and measure throughput.
 //
-//   goose examples/aes_gcm_demo.goose
+//   goose examples/bignum/aes_gcm_demo.goose
 import std;
 import os;
-import gslib from "../../..";
+import gslib from "../..";
 import gslib.crypto.bignum;
 import gslib.crypto.bignum.gcm;
 import gslib.crypto.bignum.entropy;
@@ -16,7 +16,7 @@ fn hex(b: const u8[:]) -> u8[>..] {
 }
 
 fn main() {
-    var key: u8[32] = [0; 32];
+    var key:   u8[32] = [0; 32];
     var nonce: u8[12] = [0; 12];
     bignum::random_bytes(key);
     bignum::random_bytes(nonce);                         // never reuse one under a key

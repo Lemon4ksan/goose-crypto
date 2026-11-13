@@ -2,10 +2,10 @@
 // signatures with SHA-256 and SHA-384, Ed25519, and HKDF turning a shared
 // secret into keys. Each operation is timed.
 //
-//   goose examples/ecc_demo.goose
+//   goose examples/bignum/ecc_demo.goose
 import std;
 import os;
-import gslib from "../../..";
+import gslib from "../..";
 import gslib.crypto.bignum;
 import gslib.crypto.bignum.ec;
 import gslib.crypto.bignum.ed25519;

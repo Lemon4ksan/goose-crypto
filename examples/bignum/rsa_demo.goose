@@ -1,10 +1,10 @@
 // RSA with SHA-256: make a key, sign and verify with PSS and PKCS #1 v1.5,
 // encrypt a short secret with OAEP, and time each operation.
 //
-//   goose examples/rsa_demo.goose [bits]
+//   goose examples/bignum/rsa_demo.goose [bits]
 import std;
 import os;
-import gslib from "../../..";
+import gslib from "../..";
 import gslib.crypto.bignum;
 import gslib.crypto.bignum.rsa;
 

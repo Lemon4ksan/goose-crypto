@@ -2,10 +2,10 @@
 // makes a key pair, they swap public keys, and each combines its own
 // private key with the other's public key.
 //
-//   goose examples/x25519_demo.goose
+//   goose examples/bignum/x25519_demo.goose
 import std;
 import os;
-import gslib from "../../..";
+import gslib from "../..";
 import gslib.crypto.bignum;
 import gslib.crypto.bignum.x25519;
 import gslib.crypto.bignum.ct;
