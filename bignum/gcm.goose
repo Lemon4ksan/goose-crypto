@@ -12,9 +12,9 @@
 namespace bignum;
 
 import std;
-import crypto.bignum.ct;
-import crypto.bignum.aes;
-import crypto.bignum.cpu;
+import bignum.ct;
+import bignum.aes;
+import bignum.cpu;
 
 // The hash key's first four powers H, H^2, H^3, H^4, each as the six
 // operands its products take (see ghash_acc); or, with the CPU's

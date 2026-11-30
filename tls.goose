@@ -8,9 +8,9 @@
 namespace tls;
 
 import std;
-import crypto.bignum;
-import encoding.asn1;
-import crypto.x509;
+import bignum;
+import asn1;
+import x509;
 
 // Record content types (RFC 8446 §5.1).
 let CT_CHANGE_CIPHER_SPEC: u8 = 20;

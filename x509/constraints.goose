@@ -10,8 +10,8 @@
 namespace x509;
 
 import std;
-import crypto.x509;
-import encoding.asn1;
+import x509;
+import asn1;
 
 // GeneralName tags.
 let GN_OTHER: u32 = 0;

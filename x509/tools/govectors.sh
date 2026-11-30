@@ -1,5 +1,5 @@
 #!/bin/sh
-# Builds tools/govectors (Go's crypto/x509 and x/crypto/ocsp) offline from the module cache and runs it
+# Builds tools/govectors (Go's x509 and x/crypto/ocsp) offline from the module cache and runs it
 # with these arguments; see tools/govectors/main.go.
 #
 #	tools/govectors.sh > test/vectors/ocsp.txt   # the OCSP vectors (fresh keys each run)

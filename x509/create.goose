@@ -8,11 +8,11 @@
 namespace x509;
 
 import std;
-import crypto.x509;
-import encoding.asn1;
-import crypto.x509.keys;
-import crypto.bignum;
-import crypto.bignum.sha1;
+import x509;
+import asn1;
+import x509.keys;
+import bignum;
+import bignum.sha1;
 import entropy;
 
 // --- Names --------------------------------------------------------------------

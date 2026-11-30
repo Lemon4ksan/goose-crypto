@@ -8,14 +8,14 @@
 
 import std;
 import os;
-import gslib from "../..";
-import gslib.crypto.bignum;
-import gslib.crypto.tls;
-import gslib.crypto.tls.handshake;
-import gslib.crypto.tls.ech;
-import gslib.crypto.x509;
-import gslib.crypto.x509.create;
-import gslib.crypto.x509.keys;
+import crypto from "../..";
+import crypto.bignum;
+import crypto.tls;
+import crypto.tls.handshake;
+import crypto.tls.ech;
+import crypto.x509;
+import crypto.x509.create;
+import crypto.x509.keys;
 
 // A root, and a leaf for the hidden name and the public name: when ECH
 // is not accepted the client checks the certificate against the public one.

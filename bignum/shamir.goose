@@ -31,10 +31,10 @@ namespace bignum;
 
 import std;
 import entropy;
-import crypto.bignum;
-import crypto.bignum.ct;
-import crypto.bignum.mont;
-import crypto.bignum.rsa;
+import bignum;
+import bignum.ct;
+import bignum.mont;
+import bignum.rsa;
 
 // --- GF(2^8) and GF(2^16) ---------------------------------------------------------
 

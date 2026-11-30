@@ -10,12 +10,12 @@
 // - ls -l longnames: modes with set-id and sticky bits, recent and old
 //   dates.
 import std;
-import gslib from "../../..";
-import gslib.crypto.ssh;
-import gslib.crypto.bignum;
-import gslib.encoding.asn1;
-import gslib.crypto.x509;
-import gslib.crypto.ssh.sftp;
+import crypto from "../..";
+import crypto.ssh;
+import crypto.bignum;
+import crypto.asn1;
+import crypto.x509;
+import crypto.ssh.sftp;
 
 var failures = 0;
 var checks = 0;

@@ -9,11 +9,11 @@
 //   goose examples/ssh/port_forward.goose
 
 import std;
-import gslib from "../..";
-import gslib.crypto.ssh;
-import gslib.crypto.ssh.keys;
-import gslib.crypto.ssh.conn;
-import gslib.crypto.x509;
+import crypto from "../..";
+import crypto.ssh;
+import crypto.ssh.keys;
+import crypto.ssh.conn;
+import crypto.x509;
 
 // What the two applications saw.
 struct Seen { target: u8[..256], client_got: u8[..4096], forwarded_port: i64, forwarded_opens: i64 }

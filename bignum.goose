@@ -38,8 +38,8 @@
 namespace bignum;
 
 import std;
-import crypto.bignum.mont;
-import crypto.bignum.cpu;
+import bignum.mont;
+import bignum.cpu;
 
 struct BigInt { neg: bool, mag: u32[>..] }
 

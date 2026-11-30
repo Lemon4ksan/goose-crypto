@@ -8,14 +8,14 @@
 //   goose examples/x509/system_roots.goose -- [DIR]
 import std;
 import os;
-import gslib from "../..";
-import gslib.crypto.x509;
-import gslib.encoding.asn1;
-import gslib.crypto.bignum;
-import gslib.crypto.x509.keys;
-import gslib.crypto.x509.create;
-import gslib.crypto.x509.pool;
-import gslib.crypto.x509.verify;
+import crypto from "../..";
+import crypto.x509;
+import crypto.asn1;
+import crypto.bignum;
+import crypto.x509.keys;
+import crypto.x509.create;
+import crypto.x509.pool;
+import crypto.x509.verify;
 
 let DAY: i64 = 86400;
 

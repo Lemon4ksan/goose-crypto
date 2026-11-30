@@ -7,12 +7,12 @@
 namespace tls;
 
 import std;
-import crypto.tls;
-import crypto.bignum;
-import crypto.bignum.ct;
-import crypto.bignum.hmac;
-import crypto.bignum.sha256;
-import crypto.bignum.sha512;
+import tls;
+import bignum;
+import bignum.ct;
+import bignum.hmac;
+import bignum.sha256;
+import bignum.sha512;
 
 // HKDF-Expand-Label(secret, label, context, len), with the "tls13 " prefix
 // added here: struct { u16 length; opaque label<7..255>; opaque context<0..255> }.

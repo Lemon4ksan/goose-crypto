@@ -6,11 +6,11 @@
 //   goose examples/bignum/derive_keys.goose
 import std;
 import os;
-import gslib from "../..";
-import gslib.crypto.bignum;
-import gslib.crypto.bignum.hmac;
-import gslib.crypto.bignum.kdf;
-import gslib.entropy;
+import crypto from "../..";
+import crypto.bignum;
+import crypto.bignum.hmac;
+import crypto.bignum.kdf;
+import crypto.entropy;
 
 fn hex(b: const u8[:]) -> u8[>..] {
     var out: u8[>..] = [];

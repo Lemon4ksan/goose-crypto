@@ -9,13 +9,13 @@
 namespace bignum;
 
 import std;
-import crypto.bignum.hmac;
-import crypto.bignum.sha256;
-import crypto.bignum.sha512;
-import crypto.bignum.sha1;
-import crypto.bignum.sha3;
-import crypto.bignum.md5;
-import crypto.bignum.blake2;
+import bignum.hmac;
+import bignum.sha256;
+import bignum.sha512;
+import bignum.sha1;
+import bignum.sha3;
+import bignum.md5;
+import bignum.blake2;
 
 // The hash states PBKDF2 runs, by type: absorb, and finish into out
 // (hash_len bytes).

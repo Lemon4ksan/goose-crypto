@@ -7,8 +7,8 @@
 namespace bignum;
 
 import std;
-import crypto.bignum.ct;
-import crypto.bignum.modes;
+import bignum.ct;
+import bignum.modes;
 
 // One doubling in GF(2^n) (n = 8 bs): shift left by one, the reduction
 // constant (0x87 for 128-bit blocks, 0x1b for 64) XORed in under a mask

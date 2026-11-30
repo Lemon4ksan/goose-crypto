@@ -16,13 +16,13 @@
 //   goose tools/make_curves.goose -- <dir>
 import std;
 import os;
-import gslib from "../../..";
-import gslib.crypto.x509;
-import gslib.encoding.asn1;
-import gslib.crypto.x509.keys;
-import gslib.crypto.x509.create;
-import gslib.crypto.x509.cms;
-import gslib.crypto.x509.cms_env;
+import crypto from "../..";
+import crypto.x509;
+import crypto.asn1;
+import crypto.x509.keys;
+import crypto.x509.create;
+import crypto.x509.cms;
+import crypto.x509.cms_env;
 
 let CONTENT: const u8[:] = "Hello from the new curves, made here.\r\n";
 

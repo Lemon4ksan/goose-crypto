@@ -33,13 +33,13 @@
 namespace bignum;
 
 import std;
-import crypto.bignum;
-import crypto.bignum.ct;
-import crypto.bignum.mont;
-import crypto.bignum.hmac;
+import bignum;
+import bignum.ct;
+import bignum.mont;
+import bignum.hmac;
 import entropy;
-import crypto.bignum.cpu;
-import crypto.bignum.p256_table;
+import bignum.cpu;
+import bignum.p256_table;
 
 // The field prime p and group order n with their Montgomery constants, and
 // p - 2, n - 2 for inversion by Fermat. a, b, b3 = 3b, gx and gy are in

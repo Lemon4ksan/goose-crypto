@@ -7,9 +7,9 @@
 // against both, NAF digits against the scalar, scalars mod L against
 // BigInt, and the cofactored check on an R moved by a point of order 8.
 import std;
-import gslib from "../../..";
-import gslib.crypto.bignum;
-import gslib.crypto.bignum.ed25519;
+import crypto from "../..";
+import crypto.bignum;
+import crypto.bignum.ed25519;
 
 var failures = 0;
 var checks = 0;

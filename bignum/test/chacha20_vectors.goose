@@ -4,9 +4,9 @@
 // openssl), Poly1305 with the largest key and message limbs, and the AEAD
 // opened with each part tampered with in turn.
 import std;
-import gslib from "../../..";
-import gslib.crypto.bignum;
-import gslib.crypto.bignum.chacha20;
+import crypto from "../..";
+import crypto.bignum;
+import crypto.bignum.chacha20;
 
 var failures = 0;
 var checks = 0;

@@ -9,12 +9,12 @@
 // 200 (600 for ChaCha20), at unaligned offsets, with counters that wrap
 // inside a pass, and streamed in uneven pieces.
 import std;
-import gslib from "../../..";
-import gslib.crypto.bignum;
-import gslib.crypto.bignum.aes;
-import gslib.crypto.bignum.gcm;
-import gslib.crypto.bignum.modes;
-import gslib.crypto.bignum.chacha20;
+import crypto from "../..";
+import crypto.bignum;
+import crypto.bignum.aes;
+import crypto.bignum.gcm;
+import crypto.bignum.modes;
+import crypto.bignum.chacha20;
 
 var failures = 0;
 var checks = 0;

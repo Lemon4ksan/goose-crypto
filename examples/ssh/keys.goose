@@ -7,12 +7,12 @@
 //   goose examples/ssh/keys.goose
 
 import std;
-import gslib from "../..";
-import gslib.crypto.ssh;
-import gslib.crypto.ssh.keys;
-import gslib.crypto.x509;
-import gslib.crypto.x509.keys;
-import gslib.encoding.asn1;
+import crypto from "../..";
+import crypto.ssh;
+import crypto.ssh.keys;
+import crypto.x509;
+import crypto.x509.keys;
+import crypto.asn1;
 
 fn run() {
     // A new key, with a comment, as `ssh-keygen -t ed25519 -C ...`.

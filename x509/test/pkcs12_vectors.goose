@@ -8,12 +8,12 @@
 // under any password but the empty one. Each key and its certificates
 // are encoded again with pkcs12_encode and read back.
 import std;
-import gslib from "../../..";
-import gslib.crypto.x509;
-import gslib.encoding.asn1;
-import gslib.crypto.bignum;
-import gslib.crypto.x509.keys;
-import gslib.crypto.x509.pkcs12;
+import crypto from "../..";
+import crypto.x509;
+import crypto.asn1;
+import crypto.bignum;
+import crypto.x509.keys;
+import crypto.x509.pkcs12;
 
 var failures = 0;
 var checks = 0;

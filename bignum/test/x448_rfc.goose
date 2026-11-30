@@ -1,9 +1,9 @@
 // RFC 7748 test vectors for X448: §5.2 (two single calls and the 1 and
 // 1000 iteration chain) and §6.2 (Alice and Bob's key agreement).
 import std;
-import gslib from "../../..";
-import gslib.crypto.bignum;
-import gslib.crypto.bignum.x448;
+import crypto from "../..";
+import crypto.bignum;
+import crypto.bignum.x448;
 
 fn unhex(s: const u8[:]) -> u8[56] {
     assert(s.len == 112);

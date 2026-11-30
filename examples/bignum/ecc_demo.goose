@@ -5,11 +5,11 @@
 //   goose examples/bignum/ecc_demo.goose
 import std;
 import os;
-import gslib from "../..";
-import gslib.crypto.bignum;
-import gslib.crypto.bignum.ec;
-import gslib.crypto.bignum.ed25519;
-import gslib.crypto.bignum.hmac;
+import crypto from "../..";
+import crypto.bignum;
+import crypto.bignum.ec;
+import crypto.bignum.ed25519;
+import crypto.bignum.hmac;
 
 fn hex(b: const u8[:]) -> u8[>..] {
     var out: u8[>..] = [];

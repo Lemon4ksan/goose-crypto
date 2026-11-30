@@ -10,15 +10,15 @@
 //   requests, close; 3 MB each way through the windows; a rekey in the
 //   middle of it, both sides' accounts, and data after it; strict KEX on.
 import std;
-import gslib from "../../..";
-import gslib.crypto.ssh;
-import gslib.crypto.bignum;
-import gslib.encoding.asn1;
-import gslib.crypto.x509;
-import gslib.crypto.ssh.keys;
-import gslib.crypto.ssh.cipher;
-import gslib.crypto.ssh.kex;
-import gslib.crypto.ssh.conn;
+import crypto from "../..";
+import crypto.ssh;
+import crypto.bignum;
+import crypto.asn1;
+import crypto.x509;
+import crypto.ssh.keys;
+import crypto.ssh.cipher;
+import crypto.ssh.kex;
+import crypto.ssh.conn;
 
 var failures = 0;
 var checks = 0;

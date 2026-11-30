@@ -9,8 +9,8 @@
 namespace bignum;
 
 import std;
-import crypto.bignum.ct;
-import crypto.bignum.cpu;
+import bignum.ct;
+import bignum.cpu;
 
 // -1/m mod 2^32 for odd m0, by Newton's iteration (each step doubles the
 // correct low bits; m0 is its own inverse mod 8).

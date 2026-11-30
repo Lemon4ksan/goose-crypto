@@ -152,7 +152,7 @@ def x448_decrypt(d, env_name, rcpt, content):
 
 def main():
     goose = sys.argv[sys.argv.index("--goose") + 1] if "--goose" in sys.argv else \
-        os.environ.get("GOOSE") or shutil.which("goose") or os.path.join(ROOT, "..", "..", "..", "goose.git", "build", "goose")
+        os.environ.get("GOOSE") or shutil.which("goose") or os.path.join(ROOT, "..", "..", "goose.git", "build", "goose")
     d = tempfile.mkdtemp()
     p = subprocess.run([goose, os.path.join(ROOT, "tools", "make_curves.goose"), "--", d], capture_output=True, text=True)
     assert p.returncode == 0, p.stderr

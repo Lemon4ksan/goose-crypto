@@ -1,7 +1,7 @@
-/* crypto/bignum/src/cpu.h: the CPU's crypto and wide-arithmetic instructions
-   for gslib, until goose's std has them. bignum's cpu module (cpu.goose)
+/* bignum/src/cpu.h: the CPU's crypto and wide-arithmetic instructions
+   for goose-crypto, until goose's std has them. bignum's cpu module (cpu.goose)
    declares each function here as an extern fn; this header, listed in
-   gslib.build's c_headers, defines them as static functions in the
+   crypto.build's c_headers, defines them as static functions in the
    program's own C, so that the C compiler inlines them into the Goose
    loops that call them (a separately compiled C file would cost a call
    per AES round or limb product).

@@ -7,8 +7,8 @@
 // (cpu::hardware_aes() and the others are not printed).
 
 import std;
-import gslib from "../../..";
-import gslib.crypto.bignum.cpu;
+import crypto from "../..";
+import crypto.bignum.cpu;
 
 extern fn soft_round(s0: u64, s1: u64, k0: u64, k1: u64, hi: u64&, inverse: i32, last: i32) -> u64 = "gslc_aes_round_soft";
 extern fn soft_imc(s0: u64, s1: u64, hi: u64&) -> u64 = "gslc_aes_imc_soft";

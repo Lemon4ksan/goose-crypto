@@ -3,9 +3,9 @@
 // samples do not have (17 bytes, and 1 byte of an empty message), from
 // openssl's KMAC; then a tag of one length is not a prefix of another's.
 import std;
-import gslib from "../../..";
-import gslib.crypto.bignum;
-import gslib.crypto.bignum.kmac;
+import crypto from "../..";
+import crypto.bignum;
+import crypto.bignum.kmac;
 
 var failures = 0;
 var checks = 0;

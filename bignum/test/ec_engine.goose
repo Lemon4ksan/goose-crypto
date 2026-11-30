@@ -7,9 +7,9 @@
 // sum of two constant-time multiplications, including the cases where its
 // additions meet a doubling or infinity (Q = G with u1 = u2 or u1 = -u2).
 import std;
-import gslib from "../../..";
-import gslib.crypto.bignum;
-import gslib.crypto.bignum.ec;
+import crypto from "../..";
+import crypto.bignum;
+import crypto.bignum.ec;
 
 var failures = 0;
 var checks = 0;

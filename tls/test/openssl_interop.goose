@@ -6,13 +6,13 @@
 // data. Every record it opens it also seals again, which must give
 // OpenSSL's bytes exactly.
 import std;
-import gslib from "../../..";
-import gslib.crypto.tls;
-import gslib.crypto.bignum;
-import gslib.encoding.asn1;
-import gslib.crypto.x509;
-import gslib.crypto.tls.schedule;
-import gslib.crypto.tls.record;
+import crypto from "../..";
+import crypto.tls;
+import crypto.bignum;
+import crypto.asn1;
+import crypto.x509;
+import crypto.tls.schedule;
+import crypto.tls.record;
 
 var failures = 0;
 var checks = 0;

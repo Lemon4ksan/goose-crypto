@@ -16,7 +16,7 @@
 namespace bignum;
 
 import std;
-import crypto.bignum.cpu;
+import bignum.cpu;
 
 // The S-box on the eight bit planes of q (q[0] the low bit), for planes of
 // any width: u32 for the key schedule (and Camellia), u64 for the rounds.

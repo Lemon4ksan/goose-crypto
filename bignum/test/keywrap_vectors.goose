@@ -3,10 +3,10 @@
 // each unwrapped again after flipping every bit of the wrapped key in turn,
 // which must fail and give nothing back.
 import std;
-import gslib from "../../..";
-import gslib.crypto.bignum;
-import gslib.crypto.bignum.keywrap;
-import gslib.entropy;
+import crypto from "../..";
+import crypto.bignum;
+import crypto.bignum.keywrap;
+import crypto.entropy;
 
 var failures = 0;
 var checks = 0;

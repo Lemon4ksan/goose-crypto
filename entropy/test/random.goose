@@ -2,8 +2,8 @@
 // the checks found, so the expected output is the same on every run.
 
 import std;
-import gslib from "../..";
-import gslib.entropy;
+import crypto from "../..";
+import crypto.entropy;
 
 var failed = 0;
 

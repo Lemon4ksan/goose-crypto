@@ -5,15 +5,15 @@
 //   goose examples/bignum/mac.goose
 import std;
 import os;
-import gslib from "../..";
-import gslib.crypto.bignum;
-import gslib.crypto.bignum.hmac;
-import gslib.crypto.bignum.ct;
-import gslib.crypto.bignum.aes;
-import gslib.crypto.bignum.camellia;
-import gslib.crypto.bignum.cmac;
-import gslib.crypto.bignum.chacha20;
-import gslib.entropy;
+import crypto from "../..";
+import crypto.bignum;
+import crypto.bignum.hmac;
+import crypto.bignum.ct;
+import crypto.bignum.aes;
+import crypto.bignum.camellia;
+import crypto.bignum.cmac;
+import crypto.bignum.chacha20;
+import crypto.entropy;
 
 fn hex(b: const u8[:]) -> u8[>..] {
     var out: u8[>..] = [];

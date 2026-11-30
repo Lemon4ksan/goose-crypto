@@ -10,12 +10,12 @@
 //   goose examples/ssh/login.goose
 
 import std;
-import gslib from "../..";
-import gslib.crypto.bignum;
-import gslib.crypto.ssh;
-import gslib.crypto.ssh.keys;
-import gslib.crypto.ssh.conn;
-import gslib.crypto.x509;
+import crypto from "../..";
+import crypto.bignum;
+import crypto.ssh;
+import crypto.ssh.keys;
+import crypto.ssh.conn;
+import crypto.x509;
 
 // One login, typing `password` when asked. Whether it got in, the
 // known_hosts line for a host key the user accepted (empty if none was

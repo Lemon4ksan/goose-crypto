@@ -12,10 +12,10 @@
 //   goose examples/asn1/pem_keys.goose
 
 import std;
-import gslib from "../..";
-import gslib.encoding.asn1;
-import gslib.crypto.bignum;
-import gslib.crypto.bignum.x25519;
+import crypto from "../..";
+import crypto.asn1;
+import crypto.bignum;
+import crypto.bignum.x25519;
 
 let X25519 = "1.3.101.110";
 

@@ -8,8 +8,8 @@
 namespace bignum;
 
 import std;
-import crypto.bignum.ct;
-import crypto.bignum.aes;
+import bignum.ct;
+import bignum.aes;
 
 // RFC 3394 §2.2.3.1's default initial value, and RFC 5649 §3's alternative
 // one, whose low half is the message length.

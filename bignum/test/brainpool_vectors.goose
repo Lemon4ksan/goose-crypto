@@ -8,9 +8,9 @@
 // one curve given to another, and scalars out of range. Last, the
 // general-a addition run on P-256 must give P-256's own results.
 import std;
-import gslib from "../../..";
-import gslib.crypto.bignum;
-import gslib.crypto.bignum.ec;
+import crypto from "../..";
+import crypto.bignum;
+import crypto.bignum.ec;
 
 var failures = 0;
 var checks = 0;

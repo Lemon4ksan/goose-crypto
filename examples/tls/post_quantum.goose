@@ -9,12 +9,12 @@
 
 import std;
 import os;
-import gslib from "../..";
-import gslib.crypto.tls;
-import gslib.crypto.tls.handshake;
-import gslib.crypto.x509;
-import gslib.crypto.x509.create;
-import gslib.crypto.x509.keys;
+import crypto from "../..";
+import crypto.tls;
+import crypto.tls.handshake;
+import crypto.x509;
+import crypto.x509.create;
+import crypto.x509.keys;
 
 // A root and a leaf for example.com, both on keys of `kind`.
 fn make_pki(kind: i64) -> u8[>..], u8[>..], u8[>..] {

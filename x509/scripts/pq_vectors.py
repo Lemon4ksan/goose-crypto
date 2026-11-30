@@ -8,7 +8,7 @@ SubjectPublicKeyInfo; DSA keys of each (L, N) in PKCS #8 and openssl's
 (ML-DSA-87 root, ML-DSA-65 intermediate, leaves on ML-DSA-44 and P-256
 keys) and a DSA one (signed with SHA-256 and SHA-224), whose path cases
 openssl verify must agree with. From Go (tools/govectors, `pq`): an
-ML-DSA hierarchy made by crypto/x509 and Go's PKCS #8 for fixed seeds.
+ML-DSA hierarchy made by x509 and Go's PKCS #8 for fixed seeds.
 
     mlkey <set> <seed-only> <seed+expanded> <expanded-only> <spki>
     dsakey <L>_<N> <pkcs8> <traditional> <spki>

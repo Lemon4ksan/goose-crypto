@@ -10,16 +10,16 @@
 namespace x509;
 
 import std;
-import encoding.asn1;
-import crypto.bignum;
-import crypto.bignum.rsa;
-import crypto.bignum.ec;
-import crypto.bignum.ed25519;
-import crypto.bignum.ed448;
-import crypto.bignum.hmac;
-import crypto.bignum.mldsa;
-import crypto.bignum.slhdsa;
-import crypto.bignum.dsa;
+import asn1;
+import bignum;
+import bignum.rsa;
+import bignum.ec;
+import bignum.ed25519;
+import bignum.ed448;
+import bignum.hmac;
+import bignum.mldsa;
+import bignum.slhdsa;
+import bignum.dsa;
 
 // Errors, from parsing or validation; OK is 0.
 let OK: i64 = 0;

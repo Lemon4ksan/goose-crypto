@@ -19,8 +19,8 @@
 //   goose examples/asn1/der_record.goose
 
 import std;
-import gslib from "../..";
-import gslib.encoding.asn1;
+import crypto from "../..";
+import crypto.asn1;
 
 fn main() {
     let serial:  u8[] = [0x8f, 0x01, 0x02, 0x03, 0x04, 0x05, 0x06, 0x07, 0x08];  // top bit set: needs a 00

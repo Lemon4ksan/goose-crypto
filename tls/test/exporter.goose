@@ -6,10 +6,10 @@
 // (TLS 1.2, no context) and RFC 9190's EXPORTER_EAP_TLS_Key_Material with
 // the type byte as context.
 import std;
-import gslib from "../../..";
-import gslib.crypto.tls;
-import gslib.crypto.x509;
-import gslib.crypto.tls.handshake;
+import crypto from "../..";
+import crypto.tls;
+import crypto.x509;
+import crypto.tls.handshake;
 
 var failures = 0;
 var checks = 0;

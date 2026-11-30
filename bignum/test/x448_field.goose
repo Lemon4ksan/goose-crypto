@@ -5,9 +5,9 @@
 // bound (2^27 + 17, either sign), so --debug's overflow checks see the
 // largest products the code can form.
 import std;
-import gslib from "../../..";
-import gslib.crypto.bignum;
-import gslib.crypto.bignum.x448;
+import crypto from "../..";
+import crypto.bignum;
+import crypto.bignum.x448;
 
 var failures = 0;
 var checks = 0;

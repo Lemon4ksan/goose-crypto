@@ -8,9 +8,9 @@
 // KEM, and the refusals: tampered messages and encapsulated keys, wrong
 // info or PSK, inconsistent modes.
 import std;
-import gslib from "../../..";
-import gslib.crypto.bignum;
-import gslib.crypto.bignum.hpke;
+import crypto from "../..";
+import crypto.bignum;
+import crypto.bignum.hpke;
 
 var failures = 0;
 var checks = 0;

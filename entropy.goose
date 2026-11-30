@@ -6,7 +6,7 @@
 // generator for simulations and tests, and os's random_seed falls back to
 // the clocks: neither is for secrets.
 //
-//   import gslib.entropy;        // from a program; `import entropy;` inside gslib
+//   import crypto.entropy;        // from a program; `import entropy;` inside goose-crypto
 //
 //   var key: u8[32] = [0; 32];
 //   entropy::random_bytes(key);              // stops the program if the OS gives nothing

@@ -30,16 +30,16 @@ namespace ssh;
 
 import std;
 import base64;
-import crypto.ssh;
-import crypto.ssh.keys;
-import crypto.ssh.cipher;
-import crypto.ssh.kex;
-import crypto.bignum;
-import crypto.bignum.hmac;
-import crypto.bignum.ct;
-import crypto.bignum.bcrypt;
+import ssh;
+import ssh.keys;
+import ssh.cipher;
+import ssh.kex;
+import bignum;
+import bignum.hmac;
+import bignum.ct;
+import bignum.bcrypt;
 import entropy;
-import crypto.x509;
+import x509;
 
 let VERSION: const u8[:] = "SSH-2.0-Goose";
 

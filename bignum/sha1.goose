@@ -5,7 +5,7 @@
 namespace bignum;
 
 import std;
-import crypto.bignum.cpu;
+import bignum.cpu;
 
 struct Sha1 { h: u32[5], buf: u8[64], used: i64, total: u64 }
 

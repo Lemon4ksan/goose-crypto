@@ -7,10 +7,10 @@
 //   goose examples/bignum/dsa_demo.goose
 import std;
 import os;
-import gslib from "../..";
-import gslib.crypto.bignum;
-import gslib.crypto.bignum.dsa;
-import gslib.crypto.bignum.sha256;
+import crypto from "../..";
+import crypto.bignum;
+import crypto.bignum.dsa;
+import crypto.bignum.sha256;
 
 fn hex(b: const u8[:]) -> u8[>..] {
     var out: u8[>..] = [];

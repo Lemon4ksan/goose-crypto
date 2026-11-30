@@ -7,10 +7,10 @@
 //   goose examples/x509/parse_cert.goose -- [FILE.pem]
 import std;
 import os;
-import gslib from "../..";
-import gslib.crypto.x509;
-import gslib.encoding.asn1;
-import gslib.crypto.bignum;
+import crypto from "../..";
+import crypto.x509;
+import crypto.asn1;
+import crypto.bignum;
 
 fn date(t: i64) -> u8[>..] {
     let y, m, d = asn1::civil_from_days(t / 86400);

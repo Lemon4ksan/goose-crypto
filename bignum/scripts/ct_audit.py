@@ -54,7 +54,7 @@ def strip(line):
 
 def bigint_api():
     names = set()
-    # The library's main module sits beside its directory, at gslib's root.
+    # The library's main module sits beside its directory, at the repository's root.
     for line in open(os.path.join(ROOT, "..", "bignum.goose"), encoding="utf-8"):
         m = FN.match(line)
         if m:

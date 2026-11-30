@@ -8,20 +8,20 @@
 // at 40, 64 and 128 effective bits, from openssl. Then RFC 2268's RC2
 // vectors and RFC 2144's CAST-128 one.
 import std;
-import gslib from "../../..";
-import gslib.crypto.bignum;
-import gslib.crypto.bignum.md4;
-import gslib.crypto.bignum.ripemd160;
-import gslib.crypto.bignum.salsa20;
-import gslib.crypto.bignum.nacl;
-import gslib.crypto.bignum.bcrypt;
-import gslib.crypto.bignum.blowfish;
-import gslib.crypto.bignum.cast5;
-import gslib.crypto.bignum.twofish;
-import gslib.crypto.bignum.tea;
-import gslib.crypto.bignum.rc2;
-import gslib.crypto.bignum.aes;
-import gslib.crypto.bignum.modes;
+import crypto from "../..";
+import crypto.bignum;
+import crypto.bignum.md4;
+import crypto.bignum.ripemd160;
+import crypto.bignum.salsa20;
+import crypto.bignum.nacl;
+import crypto.bignum.bcrypt;
+import crypto.bignum.blowfish;
+import crypto.bignum.cast5;
+import crypto.bignum.twofish;
+import crypto.bignum.tea;
+import crypto.bignum.rc2;
+import crypto.bignum.aes;
+import crypto.bignum.modes;
 
 var failures = 0;
 var checks = 0;

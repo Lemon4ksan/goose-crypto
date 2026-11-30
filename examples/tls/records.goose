@@ -7,11 +7,11 @@
 //   goose examples/tls/records.goose
 
 import std;
-import gslib from "../..";
-import gslib.crypto.bignum;
-import gslib.crypto.tls;
-import gslib.crypto.tls.schedule;
-import gslib.crypto.tls.record;
+import crypto from "../..";
+import crypto.bignum;
+import crypto.tls;
+import crypto.tls.schedule;
+import crypto.tls.record;
 
 fn run() {
     let s, ok = tls::suite(tls::TLS_AES_128_GCM_SHA256);

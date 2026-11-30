@@ -7,10 +7,10 @@
 //   goose examples/bignum/random_bytes.goose
 import std;
 import os;
-import gslib from "../..";
-import gslib.crypto.bignum;
-import gslib.entropy;
-import gslib.crypto.bignum.gcm;
+import crypto from "../..";
+import crypto.bignum;
+import crypto.entropy;
+import crypto.bignum.gcm;
 
 fn hex(b: const u8[:]) -> u8[>..] {
     var out: u8[>..] = [];

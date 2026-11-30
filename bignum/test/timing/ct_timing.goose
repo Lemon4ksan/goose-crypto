@@ -17,22 +17,22 @@
 import std;
 import os;
 import math;
-import gslib from "../../../..";
-import gslib.crypto.bignum;
-import gslib.crypto.bignum.ct;
-import gslib.crypto.bignum.mont;
-import gslib.crypto.bignum.rsa;
-import gslib.crypto.bignum.x25519;
-import gslib.crypto.bignum.ec;
-import gslib.crypto.bignum.ed25519;
-import gslib.crypto.bignum.camellia;
-import gslib.crypto.bignum.cmac;
-import gslib.crypto.bignum.aes;
-import gslib.crypto.bignum.gcm;
-import gslib.crypto.bignum.chacha20;
-import gslib.crypto.bignum.mlkem;
-import gslib.crypto.bignum.hmac;
-import gslib.crypto.bignum.kdf;
+import crypto from "../../..";
+import crypto.bignum;
+import crypto.bignum.ct;
+import crypto.bignum.mont;
+import crypto.bignum.rsa;
+import crypto.bignum.x25519;
+import crypto.bignum.ec;
+import crypto.bignum.ed25519;
+import crypto.bignum.camellia;
+import crypto.bignum.cmac;
+import crypto.bignum.aes;
+import crypto.bignum.gcm;
+import crypto.bignum.chacha20;
+import crypto.bignum.mlkem;
+import crypto.bignum.hmac;
+import crypto.bignum.kdf;
 
 let LIMIT = 10.0;
 

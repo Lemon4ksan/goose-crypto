@@ -6,9 +6,9 @@
 // a lane and in a block; SHAKE output squeezed in the same kinds of pieces,
 // over three blocks and more.
 import std;
-import gslib from "../../..";
-import gslib.crypto.bignum;
-import gslib.crypto.bignum.sha3;
+import crypto from "../..";
+import crypto.bignum;
+import crypto.bignum.sha3;
 
 var failures = 0;
 var checks = 0;

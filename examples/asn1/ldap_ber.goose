@@ -14,8 +14,8 @@
 //   goose examples/asn1/ldap_ber.goose
 
 import std;
-import gslib from "../..";
-import gslib.encoding.asn1;
+import crypto from "../..";
+import crypto.asn1;
 
 let BIND_REQUEST:  u32 = 0x60;     // [APPLICATION 0], constructed
 let BIND_RESPONSE: u32 = 0x61;     // [APPLICATION 1], constructed

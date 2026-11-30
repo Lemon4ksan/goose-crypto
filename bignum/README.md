@@ -95,8 +95,8 @@ language, written in Goose: a foundation for cryptography.
 
 ```goose
 import std;
-import gslib from "SorinS/gslib@v0.9.5";   // or a path to gslib.git
-import gslib.crypto.bignum;
+import crypto from "SorinS/goose-crypto@v0.9.5";   // or a path to goose-crypto.git
+import crypto.bignum;
 
 fn main() {
     let a, ok = bignum::parse("123456789012345678901234567890");
@@ -108,19 +108,19 @@ fn main() {
 ```
 
 ```goose
-import gslib from "SorinS/gslib@v0.9.5";   // or a path to gslib.git
-import gslib.crypto.bignum;
-import gslib.crypto.bignum.x25519;
+import crypto from "SorinS/goose-crypto@v0.9.5";   // or a path to goose-crypto.git
+import crypto.bignum;
+import crypto.bignum.x25519;
 
 let sk, pk = bignum::x25519_keypair();
 let secret, ok = bignum::x25519_shared(sk, peer_pk);   // ok is false for a low-order peer
 ```
 
 ```goose
-import gslib from "SorinS/gslib@v0.9.5";   // or a path to gslib.git
-import gslib.crypto.bignum;
-import gslib.crypto.bignum.rsa;
-import gslib.crypto.bignum.gcm;
+import crypto from "SorinS/goose-crypto@v0.9.5";   // or a path to goose-crypto.git
+import crypto.bignum;
+import crypto.bignum.rsa;
+import crypto.bignum.gcm;
 
 let key = bignum::rsa_generate(2048);
 let pub = bignum::rsa_public(key);
@@ -134,11 +134,11 @@ let opened, ok2 = bignum::aes_gcm_open(key32, nonce12, aad, sealed);  // ok2 fal
 ```
 
 ```goose
-import gslib from "SorinS/gslib@v0.9.5";   // or a path to gslib.git
-import gslib.crypto.bignum;
-import gslib.crypto.bignum.ec;
-import gslib.crypto.bignum.ed25519;
-import gslib.crypto.bignum.hmac;
+import crypto from "SorinS/goose-crypto@v0.9.5";   // or a path to goose-crypto.git
+import crypto.bignum;
+import crypto.bignum.ec;
+import crypto.bignum.ed25519;
+import crypto.bignum.hmac;
 
 let c = bignum::p256();                                  // or bignum::p384()
 let sk, pk = bignum::ec_keypair(c);                      // pk is 04 || x || y
@@ -197,7 +197,7 @@ the chunk-by-chunk loop took a hardware division per limb per nine digits.
   own input. Use `add_to(x, y)`, or `let t = add(x, y); x = copy(t);`.
 - A `BigInt` is resizable, so it cannot be an array element and `==` does
   not apply. Use `eq`, and keep collections as limb arrays (see
-  gslib's `examples/bignum/factorial.goose`).
+  `examples/bignum/factorial.goose`).
 
 ## Layer 2: constant time
 
@@ -895,7 +895,7 @@ crate's private-key operation is blinded but not constant-time
 (RUSTSEC-2023-0071); the one here is both.
 
 Against Rust: BigInt. `python3 scripts/bigint_vs_rust.py [prefix]` runs
-gslib's `examples/bignum/bigint_speed.goose` and `tools/rustbigbench` on the same numbers:
+`examples/bignum/bigint_speed.goose` and `tools/rustbigbench` on the same numbers:
 num-bigint 0.4.8 for the general integers, crypto-bigint 0.5.5 for the
 constant-time Montgomery exponentiation (`mont-modexp`, against its
 `DynResidue::pow`). A name's number is the operands' size in bits;
@@ -980,7 +980,7 @@ chunk by chunk, in quadratic time.
 ## Tests
 
 ```bash
-python3 scripts/run_tests.py            # every test at -O0, -O2 and --debug, plus gslib's examples/bignum
+python3 scripts/run_tests.py            # every test at -O0, -O2 and --debug, plus examples/bignum
 python3 scripts/run_tests.py --native   # also built with the C compiler
 python3 scripts/ct_audit.py             # BigInt only on public values (run_tests.py runs it)
 python3 scripts/ct_timing.py [scale]    # timing tests of the constant-time code (about 10 s)
@@ -1219,7 +1219,7 @@ then `../goose.git/build/goose`.
 
 ## Examples
 
-In gslib's `examples/bignum/`, run from gslib's top as `goose examples/bignum/<name>.goose`
+In `examples/bignum/`, run from the repository's top as `goose examples/bignum/<name>.goose`
 (or from that folder).
 
 - `pi_digits.goose`: digits of π by Machin's formula.

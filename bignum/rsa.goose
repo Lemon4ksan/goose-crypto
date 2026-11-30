@@ -1,7 +1,7 @@
 // bignum.rsa: RSA (RFC 8017): key generation, PKCS #1 v1.5 and PSS
 // signatures and OAEP encryption with SHA-1, SHA-2 or SHA-3 (bignum.hmac's
 // hash ids), and PKCS #1 v1.5 encryption. Keys up to 8192 bits, Go's
-// limit for TLS peers' keys (crypto/tls defaultMaxRSAKeySize).
+// limit for TLS peers' keys (tls defaultMaxRSAKeySize).
 //
 // Everything that touches a private key is constant time, on limbs of the
 // key's width (bignum.ct and bignum.mont), with only the key's size public:
@@ -25,11 +25,11 @@
 namespace bignum;
 
 import std;
-import crypto.bignum;
-import crypto.bignum.ct;
-import crypto.bignum.mont;
-import crypto.bignum.sha256;
-import crypto.bignum.hmac;
+import bignum;
+import bignum.ct;
+import bignum.mont;
+import bignum.sha256;
+import bignum.hmac;
 import entropy;
 
 // Little-endian limbs, normalized: n, p and q have no zero top limb, and

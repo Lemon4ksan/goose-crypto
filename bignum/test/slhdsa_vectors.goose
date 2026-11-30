@@ -9,11 +9,11 @@
 // context, message, pre-hash or set, a context past 255 bytes, wrong
 // lengths.
 import std;
-import gslib from "../../..";
-import gslib.crypto.bignum;
-import gslib.crypto.bignum.slhdsa;
-import gslib.crypto.bignum.sha3;
-import gslib.crypto.bignum.hmac;
+import crypto from "../..";
+import crypto.bignum;
+import crypto.bignum.slhdsa;
+import crypto.bignum.sha3;
+import crypto.bignum.hmac;
 
 var failures = 0;
 var checks = 0;

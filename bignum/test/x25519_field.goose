@@ -6,9 +6,9 @@
 // 2^55 - 304 as a subtrahend), checking the values and that every result's
 // limbs are reduced (below 2^51 + 2^18).
 import std;
-import gslib from "../../..";
-import gslib.crypto.bignum;
-import gslib.crypto.bignum.x25519;
+import crypto from "../..";
+import crypto.bignum;
+import crypto.bignum.x25519;
 
 var failures = 0;
 var checks = 0;

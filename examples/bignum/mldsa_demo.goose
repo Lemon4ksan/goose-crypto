@@ -6,9 +6,9 @@
 //   goose examples/bignum/mldsa_demo.goose
 import std;
 import os;
-import gslib from "../..";
-import gslib.crypto.bignum;
-import gslib.crypto.bignum.mldsa;
+import crypto from "../..";
+import crypto.bignum;
+import crypto.bignum.mldsa;
 
 fn hex(b: const u8[:]) -> u8[>..] {
     var out: u8[>..] = [];

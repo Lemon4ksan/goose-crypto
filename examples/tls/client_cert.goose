@@ -8,13 +8,13 @@
 
 import std;
 import os;
-import gslib from "../..";
-import gslib.crypto.tls;
-import gslib.crypto.tls.handshake;
-import gslib.crypto.x509;
-import gslib.crypto.x509.create;
-import gslib.crypto.x509.keys;
-import gslib.crypto.x509.pool;
+import crypto from "../..";
+import crypto.tls;
+import crypto.tls.handshake;
+import crypto.x509;
+import crypto.x509.create;
+import crypto.x509.keys;
+import crypto.x509.pool;
 
 // A certificate under the root for `subject`, on a new key: its DER and
 // the key's PKCS #8. `dns` is its DNS name, if any; `eku` what it may do.

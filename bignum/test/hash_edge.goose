@@ -10,15 +10,15 @@
 // HMAC with keys around the block size; PBKDF2 with 1, 2, 3 and 1000
 // iterations and output that ends inside a later block.
 import std;
-import gslib from "../../..";
-import gslib.crypto.bignum;
-import gslib.crypto.bignum.hmac;
-import gslib.crypto.bignum.kdf;
-import gslib.crypto.bignum.sha1;
-import gslib.crypto.bignum.sha256;
-import gslib.crypto.bignum.sha512;
-import gslib.crypto.bignum.md5;
-import gslib.crypto.bignum.blake2;
+import crypto from "../..";
+import crypto.bignum;
+import crypto.bignum.hmac;
+import crypto.bignum.kdf;
+import crypto.bignum.sha1;
+import crypto.bignum.sha256;
+import crypto.bignum.sha512;
+import crypto.bignum.md5;
+import crypto.bignum.blake2;
 
 var failures = 0;
 var checks = 0;

@@ -6,12 +6,12 @@
 // x/crypto and crypto/* agree with every line. Then ECDSA over a BLAKE2
 // digest, and PKCS #1 v1.5 refusing BLAKE2.
 import std;
-import gslib from "../../..";
-import gslib.crypto.bignum;
-import gslib.crypto.bignum.blake2;
-import gslib.crypto.bignum.kdf;
-import gslib.crypto.bignum.rsa;
-import gslib.crypto.bignum.ec;
+import crypto from "../..";
+import crypto.bignum;
+import crypto.bignum.blake2;
+import crypto.bignum.kdf;
+import crypto.bignum.rsa;
+import crypto.bignum.ec;
 
 var failures = 0;
 var checks = 0;

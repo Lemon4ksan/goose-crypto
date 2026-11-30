@@ -7,7 +7,7 @@ namespace bignum;
 
 import std;
 import math;
-import crypto.bignum.cpu;
+import bignum.cpu;
 
 struct Sha256 { h: u32[8], buf: u8[64], used: i64, total: u64 }
 

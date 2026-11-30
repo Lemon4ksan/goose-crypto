@@ -7,17 +7,17 @@
 //   goose examples/bignum/legacy_ciphers.goose
 import std;
 import os;
-import gslib from "../..";
-import gslib.crypto.bignum;
-import gslib.crypto.bignum.modes;
-import gslib.crypto.bignum.des;
-import gslib.crypto.bignum.blowfish;
-import gslib.crypto.bignum.cast5;
-import gslib.crypto.bignum.twofish;
-import gslib.crypto.bignum.tea;
-import gslib.crypto.bignum.rc2;
-import gslib.crypto.bignum.rc4;
-import gslib.crypto.bignum.salsa20;
+import crypto from "../..";
+import crypto.bignum;
+import crypto.bignum.modes;
+import crypto.bignum.des;
+import crypto.bignum.blowfish;
+import crypto.bignum.cast5;
+import crypto.bignum.twofish;
+import crypto.bignum.tea;
+import crypto.bignum.rc2;
+import crypto.bignum.rc4;
+import crypto.bignum.salsa20;
 
 fn hex(b: const u8[:]) -> u8[>..] {
     var out: u8[>..] = [];

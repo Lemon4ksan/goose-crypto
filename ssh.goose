@@ -1,5 +1,5 @@
 // ssh: the Secure Shell protocol (RFC 4251-4254) for the Goose language,
-// on bignum's primitives, as Go's golang.org/x/crypto/ssh has it. This
+// on bignum's primitives, as Go's golang.org/x/ssh has it. This
 // module holds the message numbers and the wire encoding (RFC 4251 §5):
 // integers, strings, mpints and name-lists, written into builders and read
 // back with a cursor. ssh.keys has the keys and signatures, ssh.cipher the
@@ -9,9 +9,9 @@
 namespace ssh;
 
 import std;
-import crypto.bignum;
-import encoding.asn1;
-import crypto.x509;
+import bignum;
+import asn1;
+import x509;
 
 // Message numbers (RFC 4250 §4.1).
 let MSG_DISCONNECT: u8 = 1;

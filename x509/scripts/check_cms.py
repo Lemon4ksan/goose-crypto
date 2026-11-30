@@ -19,7 +19,7 @@ ROOT = os.path.normpath(os.path.join(os.path.dirname(__file__), ".."))
 
 def main():
     goose = sys.argv[sys.argv.index("--goose") + 1] if "--goose" in sys.argv else \
-        os.environ.get("GOOSE") or shutil.which("goose") or os.path.join(ROOT, "..", "..", "..", "goose.git", "build", "goose")
+        os.environ.get("GOOSE") or shutil.which("goose") or os.path.join(ROOT, "..", "..", "goose.git", "build", "goose")
     p = subprocess.run([goose, "run", os.path.join(ROOT, "tools", "cms_sign.goose")], capture_output=True, text=True)
     assert p.returncode == 0, p.stderr
     d = tempfile.mkdtemp()

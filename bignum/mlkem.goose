@@ -15,8 +15,8 @@
 namespace bignum;
 
 import std;
-import crypto.bignum.ct;
-import crypto.bignum.sha3;
+import bignum.ct;
+import bignum.sha3;
 import entropy;
 
 let MLKEM_Q: i16 = 3329;

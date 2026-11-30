@@ -7,10 +7,10 @@
 // method, joined from each set of parts of the threshold's size, with too
 // few parts not giving the secret.
 import std;
-import gslib from "../../..";
-import gslib.crypto.bignum;
-import gslib.crypto.bignum.shamir;
-import gslib.entropy;
+import crypto from "../..";
+import crypto.bignum;
+import crypto.bignum.shamir;
+import crypto.entropy;
 
 var failures = 0;
 var checks = 0;

@@ -15,12 +15,12 @@
 import std;
 import os;
 import math;
-import gslib from "../../../..";
-import gslib.crypto.tls;
-import gslib.crypto.bignum;
-import gslib.encoding.asn1;
-import gslib.crypto.x509;
-import gslib.crypto.tls.record;
+import crypto from "../../..";
+import crypto.tls;
+import crypto.bignum;
+import crypto.asn1;
+import crypto.x509;
+import crypto.tls.record;
 
 let LIMIT = 10.0;
 let LEN: i64 = 1024;                 // plaintext, MAC and padding

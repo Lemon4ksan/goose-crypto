@@ -14,8 +14,8 @@ namespace x509;
 
 import std;
 import os;
-import crypto.x509;
-import encoding.asn1;
+import x509;
+import asn1;
 
 // A header's size and its fields' offsets.
 let POOL_HEADER: i64 = 16;
@@ -316,7 +316,7 @@ fn pool_issuers(p: const CertPool&, c: const Cert&) -> i64[>..] {
 // --- The system's roots ------------------------------------------------------
 
 // Where the systems keep their bundles and directories, as Go looks for
-// them (crypto/x509's root_linux.go and root_bsd.go; macOS keeps its
+// them (x509's root_linux.go and root_bsd.go; macOS keeps its
 // roots in /etc/ssl/cert.pem too). The first bundle that can be read is
 // used.
 let ROOT_FILES = [

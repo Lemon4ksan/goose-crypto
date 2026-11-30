@@ -9,15 +9,15 @@
 namespace tls;
 
 import std;
-import crypto.tls;
-import crypto.tls.schedule;
-import crypto.bignum;
-import crypto.bignum.gcm;
-import crypto.bignum.chacha20;
-import crypto.bignum.aes;
-import crypto.bignum.modes;
-import crypto.bignum.hmac;
-import crypto.bignum.ct;
+import tls;
+import tls.schedule;
+import bignum;
+import bignum.gcm;
+import bignum.chacha20;
+import bignum.aes;
+import bignum.modes;
+import bignum.hmac;
+import bignum.ct;
 import entropy;
 
 // The largest plaintext fragment, and the most a protected record may

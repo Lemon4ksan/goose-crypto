@@ -7,10 +7,10 @@
 //   goose examples/ssh/transport.goose
 
 import std;
-import gslib from "../..";
-import gslib.crypto.ssh;
-import gslib.crypto.ssh.kex;
-import gslib.crypto.ssh.cipher;
+import crypto from "../..";
+import crypto.ssh;
+import crypto.ssh.kex;
+import crypto.ssh.cipher;
 
 fn run() {
     // Negotiation: the client's first choice that the server has.

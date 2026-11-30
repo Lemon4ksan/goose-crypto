@@ -14,12 +14,12 @@
 //   whose CertificateVerify this package signs over hashes).
 // The certificates are in vectors/hs_certs.txt (scripts/gen_handshake.py).
 import std;
-import gslib from "../../..";
-import gslib.crypto.tls;
-import gslib.crypto.bignum;
-import gslib.encoding.asn1;
-import gslib.crypto.x509;
-import gslib.crypto.tls.handshake;
+import crypto from "../..";
+import crypto.tls;
+import crypto.bignum;
+import crypto.asn1;
+import crypto.x509;
+import crypto.tls.handshake;
 
 var failures = 0;
 var checks = 0;

@@ -8,9 +8,9 @@
 // and reject any change. Then the largest key taken, 8192 bits
 // (vectors/rsa8192.txt): openssl's signatures and ciphertext.
 import std;
-import gslib from "../../..";
-import gslib.crypto.bignum;
-import gslib.crypto.bignum.rsa;
+import crypto from "../..";
+import crypto.bignum;
+import crypto.bignum.rsa;
 
 var failures = 0;
 var checks = 0;

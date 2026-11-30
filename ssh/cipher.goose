@@ -15,13 +15,13 @@
 namespace ssh;
 
 import std;
-import crypto.ssh;
-import crypto.bignum;
-import crypto.bignum.aes;
-import crypto.bignum.gcm;
-import crypto.bignum.chacha20;
-import crypto.bignum.hmac;
-import crypto.bignum.ct;
+import ssh;
+import bignum;
+import bignum.aes;
+import bignum.gcm;
+import bignum.chacha20;
+import bignum.hmac;
+import bignum.ct;
 import entropy;
 
 let CIPHER_NONE: i64 = 0;

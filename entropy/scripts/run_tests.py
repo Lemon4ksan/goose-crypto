@@ -9,7 +9,7 @@ run once. --native also builds and runs the tests with the C compiler.
     python3 scripts/run_tests.py [--goose PATH] [--native] [--cc NAME] [--update] [-k NAME]
 
 The compiler is --goose, else $GOOSE, else `goose` on PATH, else
-../goose.git/build/goose beside gslib.git.
+../goose.git/build/goose beside goose-crypto.git.
 """
 
 import argparse
@@ -57,7 +57,7 @@ def main():
     # A test is a program; the shared helpers (test/tv.goose) have no main.
     tests = sorted(f for f in os.listdir(test_dir)
                    if f.endswith(".goose") and "fn main()" in open(os.path.join(test_dir, f)).read())
-    # The examples are gslib's examples/entropy.
+    # The examples are examples/entropy.
     ex_dir = os.path.join(ROOT, "..", "examples", "entropy")
     examples = sorted(f for f in os.listdir(ex_dir) if f.endswith(".goose")) if os.path.isdir(ex_dir) else []
     if args.k:

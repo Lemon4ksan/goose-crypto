@@ -1,5 +1,5 @@
 #!/bin/sh
-# Builds tools/gointerop (Go's crypto/tls as the other side) offline from the module cache and runs it
+# Builds tools/gointerop (Go's tls as the other side) offline from the module cache and runs it
 # with these arguments; see tools/gointerop/main.go.
 #
 #	tools/gointerop.sh server -cert cert.pem -key key.pem -port 8443

@@ -3,7 +3,7 @@
 TLS 1.3 (RFC 8446) and TLS 1.2 (RFC 5246) for the Goose language: client
 and server connections, the key schedules and the record layer. It builds on
 [bignum](../bignum) for the cryptography,
-[x509](../x509) for certificates and [asn1](../../encoding/asn1)
+[x509](../x509) for certificates and [asn1](../asn1)
 for keys. Nothing here does I/O: a connection is fed the bytes that
 arrive, and hands back the bytes to send and the application data
 received. The caller owns the socket, or the pipe, or the test harness.
@@ -39,10 +39,10 @@ reset, which can reach the peer before it has read the alert
   AES-CBC with HMAC.
 
 ```goose
-import gslib from "SorinS/gslib@v0.9.5";   // or a path to gslib.git
-import gslib.crypto.tls;
-import gslib.crypto.tls.schedule;
-import gslib.crypto.tls.record;
+import crypto from "SorinS/goose-crypto@v0.9.5";   // or a path to goose-crypto.git
+import crypto.tls;
+import crypto.tls.schedule;
+import crypto.tls.record;
 
 let s, ok = tls::suite(tls::TLS_AES_128_GCM_SHA256);
 var sch = tls::schedule(s.hash, "");            // no PSK
@@ -60,7 +60,7 @@ let ctype, plaintext, alert = tls::open_record(inn, rec);   // alert != 0: send 
 ## Connections
 
 ```goose
-import gslib.crypto.tls.handshake;
+import crypto.tls.handshake;
 
 var cfg = tls::client_config("example.com", "");   // the system's roots, as Go with no RootCAs
 // or: tls::client_config("example.com", roots_der)  (DER certificates concatenated)
@@ -89,7 +89,7 @@ EC, Ed25519, Ed448, ML-DSA), SEC 1 or PKCS #1 DER.
 |---|---|---|
 | Suites | all three, in `cfg.suites` order | its own order of preference |
 | Key exchange | The post-quantum X25519MLKEM768 (the default), SecP256r1MLKEM768 and SecP384r1MLKEM1024 hybrids and MLKEM1024 alone; X25519, P-256, P-384, P-521; X448 and brainpoolP256r1tls13, P384r1tls13 and P512r1tls13 (RFC 8734). The defaults are Go's, everything but MLKEM1024, then X448 and the three Brainpool groups last. The client sends a share for the first of `cfg.groups` that TLS 1.3 takes (plus, beside a hybrid, a share of its ECDH part on the same key, as Go does) and reaches the others through HelloRetryRequest; so the new groups cost a ClientHello 8 bytes and no share (their schemes, offered by default, 8 more), and a server that wants one asks for it | its first group the client has a share for, else a HelloRetryRequest for its first group the client supports; never TLS 1.2's Brainpool code points (26-28) |
-| Certificates | checked by `x509::verify_with_roots`: chain to `cfg.roots`, or to the system's roots when `cfg.system_roots`, name `cfg.server_name`, time `cfg.now` (0 for now); `cfg.verify = false` skips it. Verifying with no `cfg.server_name` is refused, as in Go: `client_start` fails with internal_error and sends nothing. Whatever `verify`, a leaf with keyUsage must allow what TLS does with it (digitalSignature to sign, in TLS 1.3 and 1.2 alike and RSA keys included, as RFC 5246 §7.4.2 requires and stricter than OpenSSL; keyEncipherment for RSA key exchange). RSA keys are taken from 1024 to 8192 bits, Go's limits (rsa1024min, and crypto/tls's defaultMaxRSAKeySize for peers) | sends `cfg.chain`, signs CertificateVerify with RSA-PSS, ECDSA (P-256, P-384, P-521, and the Brainpool curves with RFC 8734's schemes), Ed25519, Ed448 or ML-DSA as its key and the client allow. One certificate: there is no choosing among several by the client's signature_algorithms |
+| Certificates | checked by `x509::verify_with_roots`: chain to `cfg.roots`, or to the system's roots when `cfg.system_roots`, name `cfg.server_name`, time `cfg.now` (0 for now); `cfg.verify = false` skips it. Verifying with no `cfg.server_name` is refused, as in Go: `client_start` fails with internal_error and sends nothing. Whatever `verify`, a leaf with keyUsage must allow what TLS does with it (digitalSignature to sign, in TLS 1.3 and 1.2 alike and RSA keys included, as RFC 5246 §7.4.2 requires and stricter than OpenSSL; keyEncipherment for RSA key exchange). RSA keys are taken from 1024 to 8192 bits, Go's limits (rsa1024min, and tls's defaultMaxRSAKeySize for peers) | sends `cfg.chain`, signs CertificateVerify with RSA-PSS, ECDSA (P-256, P-384, P-521, and the Brainpool curves with RFC 8734's schemes), Ed25519, Ed448 or ML-DSA as its key and the client allow. One certificate: there is no choosing among several by the client's signature_algorithms |
 | CertificateVerify | ML-DSA-44/65/87 (draft-ietf-tls-mldsa, offered first, as Go does), RSA-PSS, RSA PKCS #1 v1.5, ECDSA P-256/P-384/P-521, ecdsa_brainpoolP256r1tls13_sha256, P384r1tls13_sha384, P512r1tls13_sha512 (0x081a-0x081c, each bound to its curve), Ed25519, Ed448 (0x0808) | |
 | Client certificates | sends `cfg.cert_chain` (set with `tls::set_client_certificate(cfg, chain_der, key_der)`) when asked, if its key signs with a scheme the server takes and, if the server names CAs, one of its certificates was issued by one of them; otherwise an empty Certificate | asks per `cfg.client_auth`, Go's modes: `NO_CLIENT_CERT` (the default), `REQUEST_CLIENT_CERT`, `REQUIRE_ANY_CLIENT_CERT`, `VERIFY_CLIENT_CERT_IF_GIVEN`, `REQUIRE_AND_VERIFY_CLIENT_CERT`; names the CAs of `cfg.client_cas` and checks chains against them (the system's roots when empty, as Go) for client authentication; `tls::peer_certificates(c)`, `tls::peer_verified(c)` |
 | ALPN | `cfg.alpn` offered | its first protocol the client offered, or `no_application_protocol` |
@@ -172,7 +172,7 @@ test/signer.goose covers every key type in TLS 1.3, P-256 and RSA in TLS
 
 ### Resumption
 
-Resumption works as in Go's crypto/tls, with PSK and (EC)DHE
+Resumption works as in Go's tls, with PSK and (EC)DHE
 (psk_dhe_ke) and no 0-RTT:
 
 ```goose
@@ -416,7 +416,7 @@ older, and renegotiation.
 
 ## Examples
 
-In gslib's `examples/tls/`, run from gslib's top as `goose examples/tls/<name>.goose`
+In `examples/tls/`, run from the repository's top as `goose examples/tls/<name>.goose`
 (or from that folder); each checks its own results.
 
 - `handshake.goose`: a TLS 1.3 client and server in one process, with certificates made by x509: data, a key update, close_notify.
@@ -437,7 +437,7 @@ In gslib's `examples/tls/`, run from gslib's top as `goose examples/tls/<name>.g
 python3 scripts/run_tests.py            # at -O0, -O2 and --debug
 python3 scripts/run_tests.py --native   # also built with the C compiler
 python3 scripts/live_interop.py         # live, against OpenSSL (below)
-python3 scripts/go_interop.py           # live, against Go's crypto/tls (below)
+python3 scripts/go_interop.py           # live, against Go's tls (below)
 python3 scripts/gen_handshake.py        # remake vectors/hs_certs.txt
 python3 scripts/gen_handshake.py --add  # add the key types it lacks, under its CAs
 python3 scripts/openssl_interop.py      # recapture vectors of OpenSSL's connections
@@ -621,7 +621,7 @@ covers:
   takes a Brainpool client certificate (between two OpenSSLs too): those
   cases are pinned as refused.
 
-`scripts/go_interop.py` runs this package against Go's crypto/tls
+`scripts/go_interop.py` runs this package against Go's tls
 (`tools/gointerop`, standard library only; `tools/gointerop.sh` runs it
 by hand) over sockets on 127.0.0.1.
 It checks resumption both ways: this client with a Go server's ticket, and

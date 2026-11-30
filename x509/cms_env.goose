@@ -54,21 +54,21 @@
 namespace x509;
 
 import std;
-import crypto.x509;
-import crypto.x509.keys;
-import crypto.x509.cms;
-import encoding.asn1;
-import crypto.bignum;
-import crypto.bignum.rsa;
-import crypto.bignum.ec;
-import crypto.bignum.x448;
-import crypto.bignum.mlkem;
-import crypto.bignum.aes;
-import crypto.bignum.des;
-import crypto.bignum.modes;
-import crypto.bignum.gcm;
-import crypto.bignum.keywrap;
-import crypto.bignum.hmac;
+import x509;
+import x509.keys;
+import x509.cms;
+import asn1;
+import bignum;
+import bignum.rsa;
+import bignum.ec;
+import bignum.x448;
+import bignum.mlkem;
+import bignum.aes;
+import bignum.des;
+import bignum.modes;
+import bignum.gcm;
+import bignum.keywrap;
+import bignum.hmac;
 import entropy;
 
 let OID_CMS_ENVELOPED_DATA:      const u8[:] = "1.2.840.113549.1.7.3";

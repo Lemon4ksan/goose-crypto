@@ -4,8 +4,8 @@
 // products and squares against each other on words that are mostly all
 // ones or zero, and q b + r == a with 0 <= r < b for the division.
 import std;
-import gslib from "../../..";
-import gslib.crypto.bignum;
+import crypto from "../..";
+import crypto.bignum;
 
 var failures = 0;
 var cases = 0;

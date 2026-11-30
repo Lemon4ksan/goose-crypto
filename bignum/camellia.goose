@@ -13,7 +13,7 @@
 namespace bignum;
 
 import std;
-import crypto.bignum.aes;
+import bignum.aes;
 
 // The subkeys in encryption order: kw1..kw4, k1..k18 or k1..k24, ke1..ke4
 // or ke1..ke6. Decryption takes them in reverse (RFC 3713 §2.3.3).

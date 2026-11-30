@@ -12,7 +12,7 @@
 namespace bignum;
 
 import std;
-import crypto.bignum.ct;
+import bignum.ct;
 import entropy;
 
 struct Fe448 { v: i64[16] }

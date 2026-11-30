@@ -11,16 +11,16 @@
 //   keys TLS 1.2 cannot use (ML-DSA);
 // - keyUsage against what the key does, in TLS 1.3 and 1.2.
 import std;
-import gslib from "../../..";
-import gslib.crypto.tls;
-import gslib.crypto.bignum;
-import gslib.encoding.asn1;
-import gslib.crypto.x509;
-import gslib.crypto.tls.handshake;
-import gslib.crypto.tls.session;
-import gslib.crypto.tls.record;
-import gslib.crypto.x509.create;
-import gslib.crypto.x509.keys;
+import crypto from "../..";
+import crypto.tls;
+import crypto.bignum;
+import crypto.asn1;
+import crypto.x509;
+import crypto.tls.handshake;
+import crypto.tls.session;
+import crypto.tls.record;
+import crypto.x509.create;
+import crypto.x509.keys;
 
 var failures = 0;
 var checks = 0;

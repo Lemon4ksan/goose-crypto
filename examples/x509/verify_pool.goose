@@ -8,16 +8,16 @@
 //   goose examples/x509/verify_pool.goose
 import std;
 import os;
-import gslib from "../..";
-import gslib.crypto.x509;
-import gslib.encoding.asn1;
-import gslib.crypto.bignum;
-import gslib.crypto.x509.keys;
-import gslib.crypto.x509.create;
-import gslib.crypto.x509.pool;
-import gslib.crypto.x509.verify;
-import gslib.crypto.x509.constraints;
-import gslib.crypto.x509.policy;
+import crypto from "../..";
+import crypto.x509;
+import crypto.asn1;
+import crypto.bignum;
+import crypto.x509.keys;
+import crypto.x509.create;
+import crypto.x509.pool;
+import crypto.x509.verify;
+import crypto.x509.constraints;
+import crypto.x509.policy;
 
 let DAY:    i64         = 86400;
 let POLICY: const u8[:] = "1.3.6.1.4.1.55555.1";       // an example arc

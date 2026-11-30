@@ -20,10 +20,10 @@
 namespace bignum;
 
 import std;
-import crypto.bignum.sha256;
-import crypto.bignum.sha512;
-import crypto.bignum.sha3;
-import crypto.bignum.hmac;
+import bignum.sha256;
+import bignum.sha512;
+import bignum.sha3;
+import bignum.hmac;
 import entropy;
 
 // The parameter sets, in the order of their OIDs (2.16.840.1.101.3.4.3.20

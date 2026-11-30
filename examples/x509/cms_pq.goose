@@ -8,13 +8,13 @@
 //
 //   goose examples/x509/cms_pq.goose
 import std;
-import gslib from "../..";
-import gslib.crypto.x509;
-import gslib.crypto.x509.keys;
-import gslib.crypto.x509.create;
-import gslib.crypto.x509.verify;
-import gslib.crypto.x509.cms;
-import gslib.crypto.x509.cms_env;
+import crypto from "../..";
+import crypto.x509;
+import crypto.x509.keys;
+import crypto.x509.create;
+import crypto.x509.verify;
+import crypto.x509.cms;
+import crypto.x509.cms_env;
 
 let DAY: i64 = 86400;
 

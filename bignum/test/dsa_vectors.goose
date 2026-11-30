@@ -6,9 +6,9 @@
 // leftmost N bits. Then keys and signatures made here, generated
 // parameters, and refusals.
 import std;
-import gslib from "../../..";
-import gslib.crypto.bignum;
-import gslib.crypto.bignum.dsa;
+import crypto from "../..";
+import crypto.bignum;
+import crypto.bignum.dsa;
 
 var failures = 0;
 var checks = 0;

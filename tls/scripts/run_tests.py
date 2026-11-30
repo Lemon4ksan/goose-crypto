@@ -9,7 +9,7 @@ run once. --native also builds and runs the tests with the C compiler.
     python3 scripts/run_tests.py [--goose PATH] [--native] [--update] [-k NAME]
 
 The compiler is --goose, else $GOOSE, else `goose` on PATH, else
-../goose.git/build/goose beside gslib.git.
+../goose.git/build/goose beside goose-crypto.git.
 """
 
 import argparse
@@ -26,7 +26,7 @@ EXAMPLE_ARGS = {"https_get": None}
 
 def find_goose(arg):
     for cand in [arg, os.environ.get("GOOSE"), shutil.which("goose"),
-                 os.path.join(ROOT, "..", "..", "..", "goose.git", "build", "goose")]:
+                 os.path.join(ROOT, "..", "..", "goose.git", "build", "goose")]:
         if cand and os.path.isfile(cand):
             return cand
     sys.exit("no goose compiler found: pass --goose or set GOOSE")
@@ -54,8 +54,8 @@ def main():
 
     test_dir = os.path.join(ROOT, "test")
     tests = sorted(f for f in os.listdir(test_dir) if f.endswith(".goose"))
-    # The examples are gslib's examples/tls.
-    ex_dir = os.path.join(ROOT, "..", "..", "examples", "tls")
+    # The examples are examples/tls.
+    ex_dir = os.path.join(ROOT, "..", "examples", "tls")
     examples = sorted(f for f in os.listdir(ex_dir) if f.endswith(".goose")) if os.path.isdir(ex_dir) else []
     if args.k:
         tests = [t for t in tests if args.k in t]

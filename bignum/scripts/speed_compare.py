@@ -42,7 +42,7 @@ def go(secs, prefix, tmp):
 
 def main():
     ap = argparse.ArgumentParser()
-    ap.add_argument("--goose", default=os.path.join(ROOT, "..", "..", "..", "goose.git", "build", "goose"))
+    ap.add_argument("--goose", default=os.path.join(ROOT, "..", "..", "goose.git", "build", "goose"))
     ap.add_argument("--seconds", type=float, default=1)
     ap.add_argument("--cc", default="",
                     help="the C compiler goose builds with (its --cc: a name or a path)")
@@ -51,7 +51,7 @@ def main():
     with tempfile.TemporaryDirectory() as tmp:
         exe = os.path.join(tmp, "speed")
         subprocess.run([args.goose, "build"] + (["--cc", args.cc] if args.cc else [])
-                       + ["-o", exe, os.path.join(ROOT, "..", "..", "examples", "bignum", "speed.goose")], check=True, capture_output=True)
+                       + ["-o", exe, os.path.join(ROOT, "..", "examples", "bignum", "speed.goose")], check=True, capture_output=True)
         goose = speed_vs_rust.figures(subprocess.run([exe, args.prefix], check=True, capture_output=True,
                                                      text=True).stdout)
         gsoft = {n: v for n, v, _ in speed_vs_rust.figures(

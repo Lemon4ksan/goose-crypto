@@ -6,12 +6,12 @@
 namespace x509;
 
 import std;
-import crypto.x509;
-import encoding.asn1;
-import crypto.x509.constraints;
-import crypto.x509.policy;
-import crypto.x509.crl;
-import crypto.x509.pool;
+import x509;
+import asn1;
+import x509.constraints;
+import x509.policy;
+import x509.crl;
+import x509.pool;
 
 // Checks that apply to any certificate on a path: dates and extensions.
 fn check_common(c: const Cert&, now: i64) -> i64 {

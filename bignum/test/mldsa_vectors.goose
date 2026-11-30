@@ -6,10 +6,10 @@
 // encodings included. Then hedged signing here, and the refusals: another
 // context or message, a context past 255 bytes, wrong lengths.
 import std;
-import gslib from "../../..";
-import gslib.crypto.bignum;
-import gslib.crypto.bignum.mldsa;
-import gslib.crypto.bignum.sha3;
+import crypto from "../..";
+import crypto.bignum;
+import crypto.bignum.mldsa;
+import crypto.bignum.sha3;
 
 var failures = 0;
 var checks = 0;

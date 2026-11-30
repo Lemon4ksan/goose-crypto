@@ -1,8 +1,8 @@
 // Differential test: every case in vectors/bigint.txt (made by
 // scripts/gen_vectors.py from Python's integers) against bignum.
 import std;
-import gslib from "../../..";
-import gslib.crypto.bignum;
+import crypto from "../..";
+import crypto.bignum;
 
 var failures = 0;
 var cases = 0;

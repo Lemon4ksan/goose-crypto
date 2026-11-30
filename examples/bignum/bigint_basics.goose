@@ -8,8 +8,8 @@
 //   goose examples/bignum/bigint_basics.goose
 import std;
 import os;
-import gslib from "../..";
-import gslib.crypto.bignum;
+import crypto from "../..";
+import crypto.bignum;
 
 fn fail(what: const u8[:]) { print("bigint_basics: ", what); exit(1); }
 

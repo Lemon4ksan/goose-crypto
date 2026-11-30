@@ -2,12 +2,12 @@
 
 ASN.1 DER (X.690) for the Goose language: a strict reader that never
 copies, typed decoders, a writer, PEM, and a dump. It has no dependencies.
-It is the base of [x509](../../crypto/x509), and works as well for keys,
+It is the base of [x509](../x509), and works as well for keys,
 CSRs, CMS or anything else in DER.
 
 ```goose
-import gslib from "SorinS/gslib@v0.9.5";   // or a path to gslib.git
-import gslib.encoding.asn1;
+import crypto from "SorinS/goose-crypto@v0.9.5";   // or a path to goose-crypto.git
+import crypto.asn1;
 
 let ders, ok = asn1::pem_decode(text, "CERTIFICATE");
 for der in ders {
@@ -83,7 +83,7 @@ label, der)` writes a block. `dump(der)` prints one line per element, as
 
 ## Examples
 
-In gslib's `examples/asn1/`, run from gslib's top as `goose examples/asn1/<name>.goose`
+In `examples/asn1/`, run from the repository's top as `goose examples/asn1/<name>.goose`
 (or from that folder); each checks its own results.
 
 - `der_record.goose`: a record written in DER and read back with the typed readers, its `dump`, and what strict DER refuses.

@@ -7,10 +7,10 @@
 // random and extreme coefficients, and the two-state Keccak, sampling and
 // noise against their one-state forms.
 import std;
-import gslib from "../../..";
-import gslib.crypto.bignum;
-import gslib.crypto.bignum.sha3;
-import gslib.crypto.bignum.mlkem;
+import crypto from "../..";
+import crypto.bignum;
+import crypto.bignum.sha3;
+import crypto.bignum.mlkem;
 
 var failures = 0;
 var checks = 0;

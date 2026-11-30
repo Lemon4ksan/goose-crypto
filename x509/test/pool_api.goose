@@ -7,12 +7,12 @@
 // wherever they come from.
 import std;
 import os;
-import gslib from "../../..";
-import gslib.crypto.x509;
-import gslib.encoding.asn1;
-import gslib.crypto.bignum;
-import gslib.crypto.x509.pool;
-import gslib.crypto.x509.verify;
+import crypto from "../..";
+import crypto.x509;
+import crypto.asn1;
+import crypto.bignum;
+import crypto.x509.pool;
+import crypto.x509.verify;
 
 var failures = 0;
 var checks = 0;

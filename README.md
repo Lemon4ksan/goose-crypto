@@ -1,0 +1,104 @@
+# goose-crypto
+
+The cryptography of [gslib](https://github.com/SorinS/gslib) for
+[Goose](https://github.com/aardappel/goose), as a package of its own:
+arbitrary-precision and constant-time arithmetic and the primitives built
+on it, ASN.1, X.509, TLS and SSH, tested together and versioned together.
+gslib's protocols (http, quic, krb5, jwx, openpgp, mail, ...) are built on
+it.
+
+| Library | What | |
+|---|---|---|
+| `entropy` | Random bytes for keys from the operating system, as Go's crypto/rand: getentropy, or ProcessPrng on Windows, through goose's os::random_bytes; what every library that makes keys, nonces or salts uses, and a program can swap for its own (a fixed generator for tests, a TPM, an HSM) | [README](entropy/README.md) |
+| `bignum` | Integers of any size, constant-time arithmetic, and cryptography: AES, Camellia, ChaCha20, the SHA-1/2/3 and BLAKE2 hashes, HMAC, CMAC, AES Key Wrap (RFC 3394 and 5649), HKDF, PBKDF2, scrypt, Argon2, bcrypt, RSA, DSA, ECDH and ECDSA (P-224 to P-521, brainpoolP256r1/384r1/512r1), X25519, Ed25519, X448, Ed448, ML-KEM, ML-DSA, SLH-DSA, HPKE, NaCl, the legacy ciphers | [README](bignum/README.md) |
+| `asn1` | DER and BER reading and writing, PEM | [README](asn1/README.md) |
+| `x509` | Certificates: parsing, path building and verification, name constraints, policies, system roots, creating certificates, CSRs and CRLs, OCSP, PKCS #12; brainpool, Ed448 and X448 keys and signatures; post-quantum ML-DSA and SLH-DSA keys and signatures, ML-KEM keys, CMS with ML-DSA, Ed448 and brainpool signers and ML-KEM, X448 and brainpool recipients | [README](x509/README.md) |
+| `tls` | TLS 1.3 and 1.2, client and server, without I/O: resumption, client certificates, ECH, post-quantum key exchange, X448, Brainpool and Ed448 | [README](tls/README.md) |
+| `ssh` | SSH (RFC 4251-4254) without I/O, client and server, SFTP; gslib's goose-ssh, goose-sshd, goose-scp, goose-sftp-server and goose-ssh-keygen are built on it | [README](ssh/README.md) |
+
+## Using it
+
+A program declares the package once, in its root file, and imports the
+modules it uses:
+
+```goose
+import crypto from "SorinS/goose-crypto@v0.9.5";   // or a path: import crypto from "../goose-crypto.git";
+import crypto.bignum.sha256;
+import crypto.x509;
+
+fn main() {
+    print(bignum::sha256("abc").len);
+}
+```
+
+The tag pins a release; use v0.9.5 or a later one (`git tag` lists them),
+or a commit by its full hash. A program that uses gslib declares this
+package too, at the version that gslib's release asks for: the compiler
+names the line to add when it is missing.
+
+A library's module `<lib>/<m>.goose` is `import crypto.<lib>.<m>;`, and
+its main module `<lib>.goose` is `import crypto.<lib>;`. Goose namespaces
+are one identifier, so each library keeps its own (`bignum::`, `x509::`,
+`tls::`, ...). Inside the package the same modules are `import
+<lib>.<m>;`, which the compiler resolves within the package. Only the
+modules a program imports are compiled.
+
+The only C is bignum's cpu module (`bignum/src/cpu.h`): the CPU's AES,
+carry-less multiply, SHA and 64-bit limb instructions, until goose's std
+has them, named in `crypto.build`.
+
+## Layout
+
+```
+crypto.goose, crypto.build    the package's entry and its sidecar
+<lib>.goose                   each library's main module (tls.goose)
+<lib>/*.goose                 its other modules (tls/handshake.goose)
+<lib>/test, tools             its programs (excluded from the package in crypto.build)
+<lib>/scripts                 its test runners, differentials, interop
+<lib>/README.md               its documentation
+examples/<lib>/               each library's examples (excluded too)
+scripts/run_all.py            every library's unit tests
+Makefile                      the checks and tests
+```
+
+The libraries were gslib's (`crypto/`, `encoding/asn1` and `entropy`)
+up to its v0.9.5, and before that repositories of their own; this
+repository keeps their history, and `git log --follow -- <lib>` shows it.
+
+## Examples
+
+`examples/` has a folder for each library, with programs for what a user
+does first with each: hash and sign, make a CA, run a TLS or SSH client
+and server against each other in one process. Each is short, runs from
+the repository's top as
+
+```bash
+goose examples/x509/make_ca.goose
+```
+
+and checks its own results, so `make test` runs them too, with each
+library's tests. Each library's README lists its examples.
+
+## Requirements
+
+goose.git's master from 0df078fe (#345, v2026.4-69) on: bignum copies
+with `copy_from`, which #345 added (it renamed `copy_into`). entropy takes
+its bytes from `os::random_bytes`, which has ProcessPrng on Windows from
+ee261a4c (#346) on.
+
+## Tests
+
+```bash
+make test                 # every library's unit tests (make test-tls: one library's)
+make test-native          # also built with the C compiler
+make check                # type-check every example and tool
+```
+
+The compiler is `GOOSE`, else `goose` on the PATH, else
+`../goose.git/build/goose`. Each library's README has its live interop
+and differential tests (OpenSSL, Go, Wycheproof, tlsfuzzer, ...);
+gslib runs the ones that need its sockets, such as SSH against OpenSSH.
+
+## License
+
+Apache 2.0, as gslib.

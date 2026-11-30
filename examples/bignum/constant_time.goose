@@ -7,12 +7,12 @@
 //   goose examples/bignum/constant_time.goose
 import std;
 import os;
-import gslib from "../..";
-import gslib.crypto.bignum;
-import gslib.crypto.bignum.ct;
-import gslib.crypto.bignum.mont;
-import gslib.crypto.bignum.ffdh;
-import gslib.entropy;
+import crypto from "../..";
+import crypto.bignum;
+import crypto.bignum.ct;
+import crypto.bignum.mont;
+import crypto.bignum.ffdh;
+import crypto.entropy;
 
 fn fail(what: const u8[:]) { print("constant_time: ", what); exit(1); }
 

@@ -12,8 +12,8 @@ program can put another in its place.
 | Windows | `ProcessPrng` on Windows 10 and later, `RtlGenRandom` before, looked up at run time so no library is linked |
 
 ```goose
-import gslib from "SorinS/gslib@v0.9.5";
-import gslib.entropy;
+import crypto from "SorinS/goose-crypto@v0.9.5";
+import crypto.entropy;
 
 fn main() {
     var key: u8[32] = [0; 32];

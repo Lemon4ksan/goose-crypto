@@ -6,9 +6,9 @@
 // signature taken as Ed448ph or the reverse, nor S >= L, non-canonical or
 // off-curve points, x = 0 with the sign bit set, or wrong lengths.
 import std;
-import gslib from "../../..";
-import gslib.crypto.bignum;
-import gslib.crypto.bignum.ed448;
+import crypto from "../..";
+import crypto.bignum;
+import crypto.bignum.ed448;
 
 var failures = 0;
 var checks = 0;

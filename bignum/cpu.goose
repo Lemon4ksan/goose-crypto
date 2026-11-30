@@ -2,7 +2,7 @@
 // goose's std has them. These are the functions goose's
 // benchmark-crypto_instructions.patch and benchmark-limbs64.patch add to
 // std, with std's names and meaning, called here as cpu::aes_enc,
-// cpu::mul_wide and so on. Their C is src/cpu.h, a c_headers file of gslib's,
+// cpu::mul_wide and so on. Their C is src/cpu.h, a c_headers file of goose-crypto's,
 // so that it compiles into each program and inlines into the loops that
 // call it. When std has them, this module goes and the calls drop cpu::
 // (qualified, they cannot clash with std's in the meantime).

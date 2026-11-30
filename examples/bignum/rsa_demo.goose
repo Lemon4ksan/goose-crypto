@@ -4,9 +4,9 @@
 //   goose examples/bignum/rsa_demo.goose [bits]
 import std;
 import os;
-import gslib from "../..";
-import gslib.crypto.bignum;
-import gslib.crypto.bignum.rsa;
+import crypto from "../..";
+import crypto.bignum;
+import crypto.bignum.rsa;
 
 fn hex(b: const u8[:]) -> u8[>..] {
     var out: u8[>..] = [];

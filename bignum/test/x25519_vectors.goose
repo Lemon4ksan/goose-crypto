@@ -2,9 +2,9 @@
 // Python transcription of RFC 7748: random scalars, and u-coordinates that
 // include non-canonical encodings (>= p, top bit set).
 import std;
-import gslib from "../../..";
-import gslib.crypto.bignum;
-import gslib.crypto.bignum.x25519;
+import crypto from "../..";
+import crypto.bignum;
+import crypto.bignum.x25519;
 
 fn unhex(s: const u8[:]) -> u8[32] {
     assert(s.len == 64);

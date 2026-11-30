@@ -1,4 +1,4 @@
-/* crypto/bignum/src/cpu.c: cpu.h's functions as ordinary external ones, for the
+/* bignum/src/cpu.c: cpu.h's functions as ordinary external ones, for the
    library goose builds for the JIT. A JIT run's symbol table names every C
    function the package's externs do, and cpu.h's are static in each
    program's own C, which is where the JIT's code calls them. This copy

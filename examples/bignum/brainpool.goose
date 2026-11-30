@@ -7,9 +7,9 @@
 //   goose examples/bignum/brainpool.goose
 import std;
 import os;
-import gslib from "../..";
-import gslib.crypto.bignum;
-import gslib.crypto.bignum.ec;
+import crypto from "../..";
+import crypto.bignum;
+import crypto.bignum.ec;
 
 fn unhex(s: const u8[:]) -> u8[>..] {
     var out: u8[>..] = [];

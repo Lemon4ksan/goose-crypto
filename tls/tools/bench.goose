@@ -11,13 +11,13 @@
 //
 //   goose build -o bench tools/bench.goose && ./bench [prefix] [ms]
 import std;
-import gslib from "../../..";
-import gslib.crypto.tls;
-import gslib.crypto.bignum;
-import gslib.encoding.asn1;
-import gslib.crypto.x509;
-import gslib.crypto.tls.handshake;
-import gslib.crypto.tls.session;
+import crypto from "../..";
+import crypto.tls;
+import crypto.bignum;
+import crypto.asn1;
+import crypto.x509;
+import crypto.tls.handshake;
+import crypto.tls.session;
 
 var secs: f64 = 1.0;
 var only: u8[>..] = [];

@@ -14,10 +14,10 @@
 namespace bignum;
 
 import std;
-import crypto.bignum.ct;
-import crypto.bignum.mont;
-import crypto.bignum.sha3;
-import crypto.bignum.x448;
+import bignum.ct;
+import bignum.mont;
+import bignum.sha3;
+import bignum.x448;
 import entropy;
 
 struct Ed448Point { x: Fe448, y: Fe448, z: Fe448 }

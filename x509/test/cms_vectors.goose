@@ -8,11 +8,11 @@
 // verify here, and refuse a changed byte (scripts/check_cms.py has
 // openssl verify them too); the unsigned form must read back unsigned.
 import std;
-import gslib from "../../..";
-import gslib.crypto.x509;
-import gslib.encoding.asn1;
-import gslib.crypto.x509.keys;
-import gslib.crypto.x509.cms;
+import crypto from "../..";
+import crypto.x509;
+import crypto.asn1;
+import crypto.x509.keys;
+import crypto.x509.cms;
 
 var failures = 0;
 var checks = 0;

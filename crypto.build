@@ -1,0 +1,21 @@
+// goose-crypto's sidecar: bignum's cpu module (the CPU's AES, carry-less
+// multiply, SHA and 64-bit limb instructions, until goose's std has them).
+// bignum/src/cpu.h is a header of static functions in the program's own C,
+// so that they inline into the loops that call them; bignum/src/cpu.c is
+// the same once more, for the library goose builds for the JIT.
+c_headers = ["bignum/src/cpu.h"];
+c_sources = ["bignum/src/cpu.c"];
+
+// The examples and programs of each library (tests, tools), not the
+// package's own modules: the JIT's symbol table does not look for externs
+// there.
+exclude = [
+    "examples",
+    "scripts",
+    "entropy/test", "entropy/scripts",
+    "asn1/test", "asn1/scripts",
+    "bignum/test", "bignum/tools", "bignum/scripts",
+    "x509/test", "x509/tools", "x509/scripts",
+    "tls/test", "tls/tools", "tls/scripts",
+    "ssh/test", "ssh/scripts",
+];

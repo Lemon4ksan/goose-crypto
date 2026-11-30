@@ -3,10 +3,10 @@
 // signs with, a line "NAME-ALG-HASH CMS_HEX" (the content is "AuthPack, say",
 // its type id-pkinit-authData).
 import std;
-import gslib from "../../..";
-import gslib.crypto.x509;
-import gslib.crypto.x509.keys;
-import gslib.crypto.x509.cms;
+import crypto from "../..";
+import crypto.x509;
+import crypto.x509.keys;
+import crypto.x509.cms;
 
 fn unhex(s: const u8[:]) -> u8[>..] {
     var out: u8[>..] = [];

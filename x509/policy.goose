@@ -8,8 +8,8 @@
 namespace x509;
 
 import std;
-import crypto.x509;
-import encoding.asn1;
+import x509;
+import asn1;
 
 // A node of the tree: its depth, parent (-1 for the root), and valid
 // policy as OID content octets; deleted nodes stay in place.

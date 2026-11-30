@@ -5,10 +5,10 @@
 // ciphertext, the AAD or the nonce, which must fail and leave nothing
 // behind.
 import std;
-import gslib from "../../..";
-import gslib.crypto.bignum;
-import gslib.crypto.bignum.aes;
-import gslib.crypto.bignum.ccm;
+import crypto from "../..";
+import crypto.bignum;
+import crypto.bignum.aes;
+import crypto.bignum.ccm;
 
 var failures = 0;
 var checks = 0;

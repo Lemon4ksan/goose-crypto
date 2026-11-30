@@ -8,14 +8,14 @@
 //   goose examples/x509/cms_signed.goose
 import std;
 import os;
-import gslib from "../..";
-import gslib.crypto.x509;
-import gslib.encoding.asn1;
-import gslib.crypto.bignum;
-import gslib.crypto.x509.keys;
-import gslib.crypto.x509.create;
-import gslib.crypto.x509.verify;
-import gslib.crypto.x509.cms;
+import crypto from "../..";
+import crypto.x509;
+import crypto.asn1;
+import crypto.bignum;
+import crypto.x509.keys;
+import crypto.x509.create;
+import crypto.x509.verify;
+import crypto.x509.cms;
 
 let DAY:          i64         = 86400;
 let CONTENT_TYPE: const u8[:] = "1.3.6.1.4.1.55555.7";    // an example OID (x509.cms never uses id-data)

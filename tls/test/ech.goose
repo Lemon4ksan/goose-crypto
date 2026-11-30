@@ -13,14 +13,14 @@
 // - Configs: picking the first usable one, and refusing lists without one;
 //   decoding of EncodedClientHelloInner.
 import std;
-import gslib from "../../..";
-import gslib.crypto.tls;
-import gslib.crypto.bignum;
-import gslib.encoding.asn1;
-import gslib.crypto.x509;
-import gslib.crypto.tls.handshake;
-import gslib.crypto.tls.session;
-import gslib.crypto.tls.ech;
+import crypto from "../..";
+import crypto.tls;
+import crypto.bignum;
+import crypto.asn1;
+import crypto.x509;
+import crypto.tls.handshake;
+import crypto.tls.session;
+import crypto.tls.ech;
 
 var failures = 0;
 var checks = 0;

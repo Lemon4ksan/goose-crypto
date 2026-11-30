@@ -7,13 +7,13 @@
 // every length around the block edges, with truncated and altered tags
 // refused.
 import std;
-import gslib from "../../..";
-import gslib.crypto.bignum;
-import gslib.crypto.bignum.aes;
-import gslib.crypto.bignum.des;
-import gslib.crypto.bignum.camellia;
-import gslib.crypto.bignum.cmac;
-import gslib.crypto.bignum.modes;
+import crypto from "../..";
+import crypto.bignum;
+import crypto.bignum.aes;
+import crypto.bignum.des;
+import crypto.bignum.camellia;
+import crypto.bignum.cmac;
+import crypto.bignum.modes;
 
 var failures = 0;
 var checks = 0;

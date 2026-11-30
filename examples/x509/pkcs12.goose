@@ -10,12 +10,12 @@
 //   goose examples/x509/pkcs12.goose -- [FILE.p12 PASSWORD]
 import std;
 import os;
-import gslib from "../..";
-import gslib.crypto.x509;
-import gslib.encoding.asn1;
-import gslib.crypto.bignum;
-import gslib.crypto.x509.keys;
-import gslib.crypto.x509.pkcs12;
+import crypto from "../..";
+import crypto.x509;
+import crypto.asn1;
+import crypto.bignum;
+import crypto.x509.keys;
+import crypto.x509.pkcs12;
 
 fn main() {
     let a = args();

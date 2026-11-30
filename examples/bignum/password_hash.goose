@@ -7,12 +7,12 @@
 //   goose examples/bignum/password_hash.goose
 import std;
 import os;
-import gslib from "../..";
-import gslib.crypto.bignum;
-import gslib.crypto.bignum.argon2;
-import gslib.crypto.bignum.bcrypt;
-import gslib.crypto.bignum.ct;
-import gslib.entropy;
+import crypto from "../..";
+import crypto.bignum;
+import crypto.bignum.argon2;
+import crypto.bignum.bcrypt;
+import crypto.bignum.ct;
+import crypto.entropy;
 
 fn hex(b: const u8[:]) -> u8[>..] {
     var out: u8[>..] = [];

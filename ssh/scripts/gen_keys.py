@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Test vectors for ssh.keys, from ssh-keygen and Go's x/crypto/ssh.
+"""Test vectors for ssh.keys, from ssh-keygen and Go's x/ssh.
 
 Writes test/vectors/key_<name> (private keys: OpenSSH's format, and PEM
 PKCS #1, SEC 1 and PKCS #8 forms; the EC and Ed25519 PEM ones from OpenSSL)) with key_<name>.pub, and
@@ -12,8 +12,9 @@ test/vectors/keys.txt:
 The protected keys are ssh-keygen's (-p -Z cipher -a rounds), one for each
 cipher OpenSSH has for key files, and one of Go's (MarshalPrivateKeyWithPassphrase).
 
-ssh-keygen gives the fingerprints; tools/gossh (Go's x/crypto/ssh)
-signs. Go builds offline from the module cache.
+ssh-keygen gives the fingerprints; gslib's tools/ssh/gossh (Go's x/ssh)
+signs, found in $GOSSH_DIR, else ../gslib.git/tools/ssh/gossh beside this
+repository. Go builds offline from the module cache.
 
     python3 scripts/gen_keys.py
 """
@@ -25,6 +26,7 @@ import tempfile
 
 ROOT = os.path.normpath(os.path.join(os.path.dirname(__file__), ".."))
 VEC = os.path.join(ROOT, "test", "vectors")
+GOSSH = os.environ.get("GOSSH_DIR") or os.path.join(ROOT, "..", "..", "gslib.git", "tools", "ssh", "gossh")
 GO_ENV = {**os.environ, "GOFLAGS": "-mod=mod", "GOPROXY": "off", "GOSUMDB": "off"}
 
 # name, ssh-keygen arguments, private key format (None: OpenSSH's)
@@ -71,7 +73,7 @@ def main():
     os.makedirs(VEC, exist_ok=True)
     tmp = tempfile.mkdtemp()
     gobin = os.path.join(tmp, "gossh")
-    run(["go", "build", "-o", gobin, "."], cwd=os.path.join(ROOT, "tools", "gossh"), env=GO_ENV)
+    run(["go", "build", "-o", gobin, "."], cwd=GOSSH, env=GO_ENV)
     lines = []
     data = b"the data signed for ssh.keys' tests".hex()
     for name, args, fmt in KEYS:

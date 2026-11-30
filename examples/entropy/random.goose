@@ -6,8 +6,8 @@
 //
 //   goose examples/entropy/random.goose
 import std;
-import gslib from "../..";
-import gslib.entropy;
+import crypto from "../..";
+import crypto.entropy;
 
 fn hex(b: const u8[:]) -> u8[>..] {
     var out: u8[>..] = [];

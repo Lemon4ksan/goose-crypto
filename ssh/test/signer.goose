@@ -5,13 +5,13 @@
 // key, the signers counted; one signer telling two keys apart; and what
 // fails: ssh-rsa's SHA-1, a signer that answers nothing, and no signer.
 import std;
-import gslib from "../../..";
-import gslib.crypto.ssh;
-import gslib.crypto.bignum;
-import gslib.crypto.x509;
-import gslib.crypto.x509.keys;
-import gslib.crypto.ssh.keys;
-import gslib.crypto.ssh.conn;
+import crypto from "../..";
+import crypto.ssh;
+import crypto.bignum;
+import crypto.x509;
+import crypto.x509.keys;
+import crypto.ssh.keys;
+import crypto.ssh.conn;
 
 var failures = 0;
 var checks = 0;

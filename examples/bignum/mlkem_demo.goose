@@ -7,11 +7,11 @@
 //   goose examples/bignum/mlkem_demo.goose
 import std;
 import os;
-import gslib from "../..";
-import gslib.crypto.bignum;
-import gslib.crypto.bignum.mlkem;
-import gslib.crypto.bignum.hmac;
-import gslib.crypto.bignum.ct;
+import crypto from "../..";
+import crypto.bignum;
+import crypto.bignum.mlkem;
+import crypto.bignum.hmac;
+import crypto.bignum.ct;
 
 fn hex(b: const u8[:]) -> u8[>..] {
     var out: u8[>..] = [];

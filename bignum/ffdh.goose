@@ -7,9 +7,9 @@
 namespace bignum;
 
 import std;
-import crypto.bignum;
-import crypto.bignum.mont;
-import crypto.bignum.ct;
+import bignum;
+import bignum.mont;
+import bignum.ct;
 import entropy;
 
 // The primes, from RFC 3526's formula 2^n - 2^(n-64) - 1 + 2^64 *

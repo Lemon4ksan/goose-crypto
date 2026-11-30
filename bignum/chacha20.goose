@@ -12,8 +12,8 @@
 namespace bignum;
 
 import std;
-import crypto.bignum.ct;
-import crypto.bignum.cpu;
+import bignum.ct;
+import bignum.cpu;
 
 fn rotl32(x: u32, n: u32) -> u32 { (x << n) | (x >> (32 - n)) }
 

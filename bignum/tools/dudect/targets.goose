@@ -8,24 +8,24 @@
 // main, which goose_init runs.
 
 import std;
-import gslib from "../../../..";
-import gslib.crypto.bignum;
-import gslib.crypto.bignum.mont;
-import gslib.crypto.bignum.rsa;
-import gslib.crypto.bignum.x25519;
-import gslib.crypto.bignum.ec;
-import gslib.crypto.bignum.ed25519;
-import gslib.crypto.bignum.camellia;
-import gslib.crypto.bignum.cmac;
-import gslib.crypto.bignum.shamir;
-import gslib.crypto.bignum.aes;
-import gslib.crypto.bignum.gcm;
-import gslib.crypto.bignum.ccm;
-import gslib.crypto.bignum.chacha20;
-import gslib.crypto.bignum.hmac;
-import gslib.crypto.bignum.mlkem;
-import gslib.crypto.bignum.x448;
-import gslib.crypto.bignum.ed448;
+import crypto from "../../..";
+import crypto.bignum;
+import crypto.bignum.mont;
+import crypto.bignum.rsa;
+import crypto.bignum.x25519;
+import crypto.bignum.ec;
+import crypto.bignum.ed25519;
+import crypto.bignum.camellia;
+import crypto.bignum.cmac;
+import crypto.bignum.shamir;
+import crypto.bignum.aes;
+import crypto.bignum.gcm;
+import crypto.bignum.ccm;
+import crypto.bignum.chacha20;
+import crypto.bignum.hmac;
+import crypto.bignum.mlkem;
+import crypto.bignum.x448;
+import crypto.bignum.ed448;
 
 var rsa_key = bignum::RsaPrivateKey { n: [], e: [], d: [], p: [], q: [], dp: [], dq: [], qinv: [] };
 var m512: u32[..16] = [];           // an odd 512-bit modulus, with its R^2 and -1/m

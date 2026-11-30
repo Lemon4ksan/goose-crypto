@@ -21,21 +21,21 @@
 namespace x509;
 
 import std;
-import crypto.x509;
-import encoding.asn1;
-import crypto.bignum;
-import crypto.bignum.rsa;
-import crypto.bignum.ec;
-import crypto.bignum.ed25519;
-import crypto.bignum.ed448;
-import crypto.bignum.x448;
-import crypto.bignum.mldsa;
-import crypto.bignum.slhdsa;
-import crypto.bignum.mlkem;
-import crypto.bignum.sha3;
-import crypto.bignum.ct;
-import crypto.bignum.dsa;
-import crypto.bignum.hmac;
+import x509;
+import asn1;
+import bignum;
+import bignum.rsa;
+import bignum.ec;
+import bignum.ed25519;
+import bignum.ed448;
+import bignum.x448;
+import bignum.mldsa;
+import bignum.slhdsa;
+import bignum.mlkem;
+import bignum.sha3;
+import bignum.ct;
+import bignum.dsa;
+import bignum.hmac;
 import entropy;
 
 // A private key of one of the KEY_* types: an EC scalar (big-endian, the

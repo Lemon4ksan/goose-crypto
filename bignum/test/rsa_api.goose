@@ -2,9 +2,9 @@
 // the raw operations' input checks, and signatures and ciphertexts that
 // must not verify or decrypt under another key.
 import std;
-import gslib from "../../..";
-import gslib.crypto.bignum;
-import gslib.crypto.bignum.rsa;
+import crypto from "../..";
+import crypto.bignum;
+import crypto.bignum.rsa;
 
 var failures = 0;
 var checks = 0;

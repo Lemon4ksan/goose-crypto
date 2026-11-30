@@ -9,7 +9,7 @@
 namespace bignum;
 
 import std;
-import crypto.bignum.sha3;
+import bignum.sha3;
 
 // right_encode (SP 800-185 §2.3.1): x in as few big-endian bytes as it
 // takes (at least one), then their count.

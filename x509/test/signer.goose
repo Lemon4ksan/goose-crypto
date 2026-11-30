@@ -6,16 +6,16 @@
 // what an external key refuses: being signed with directly, a signer that
 // fails, and a signer for the wrong key.
 import std;
-import gslib from "../../..";
-import gslib.crypto.x509;
-import gslib.encoding.asn1;
-import gslib.crypto.bignum;
-import gslib.crypto.x509.keys;
-import gslib.crypto.x509.create;
-import gslib.crypto.x509.verify;
-import gslib.crypto.x509.crl;
-import gslib.crypto.x509.ocsp;
-import gslib.crypto.x509.cms;
+import crypto from "../..";
+import crypto.x509;
+import crypto.asn1;
+import crypto.bignum;
+import crypto.x509.keys;
+import crypto.x509.create;
+import crypto.x509.verify;
+import crypto.x509.crl;
+import crypto.x509.ocsp;
+import crypto.x509.cms;
 
 var failures = 0;
 var checks = 0;

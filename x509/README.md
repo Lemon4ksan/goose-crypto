@@ -20,13 +20,13 @@ CertificateVerify signatures.
 | `x509.cms` | CMS SignedData (RFC 5652) with one signer: `cms_sign`, `cms_sign_with` (id-data, detached, signingTime, smimeCapabilities, key identifier, Ed25519, Ed448), `cms_unsigned`, `cms_parse_signed`, `cms_parse_signed_ber`, `cms_verify`, `cms_verify_detached`, `cms_signing_time`, `cms_content`, `cms_certs`, `cms_der` (BER to DER); ML-DSA signers (RFC 9882) and SHAKE digests; PKINIT's carrier and S/MIME's |
 | `x509.cms_env` | CMS EnvelopedData and AuthEnvelopedData (RFC 5652 §6, RFC 5083/5084): `cms_encrypt`, `cms_decrypt`, `cms_content_type`; RSA-OAEP and PKCS #1 v1.5 key transport, ECDH key agreement (RFC 5753; NIST and brainpool curves), X448 key agreement (RFC 8418), ML-KEM recipients (KEMRecipientInfo, RFC 9629 and RFC 9936), AES-CBC and AES-GCM |
 | `x509.create` | `Template`, `create_certificate`, `name_der`, SAN and name-constraint builders, `create_csr`, `parse_csr`, `check_csr`, `create_crl` | It builds on
-[asn1](../../encoding/asn1) for DER and [bignum](../bignum) for the
+[asn1](../asn1) for DER and [bignum](../bignum) for the
 cryptography.
 
 ```goose
-import gslib from "SorinS/gslib@v0.9.5";   // or a path to gslib.git
-import gslib.crypto.x509;
-import gslib.crypto.x509.verify;
+import crypto from "SorinS/goose-crypto@v0.9.5";   // or a path to goose-crypto.git
+import crypto.x509;
+import crypto.x509.verify;
 
 let err = x509::verify_chain(leaf_der, intermediates_der, roots_der, now, "example.com");
 if err != x509::OK { print("certificate refused: ", x509::error_text(err)); }
@@ -88,7 +88,7 @@ The brainpool curves are named curves under id-ecPublicKey
 `KEY_EC_BP512`; `is_brainpool`, and `is_ec` takes them with the NIST
 ones), signing ECDSA with any of SHA-256, -384 and -512; secp256k1
 (1.3.132.0.10, `KEY_EC_SECP256K1`) is one too, for KMIP and the like
-(Go's crypto/x509 does not take it). Ed448
+(Go's x509 does not take it). Ed448
 (`KEY_ED448`, `SIG_ED448`, id-Ed448 1.3.101.113) and X448 (`KEY_X448`,
 id-X448 1.3.101.111) are RFC 8410's: parameters absent. The TLS 1.3
 ECDSA schemes name a NIST curve, so `verify_scheme` refuses brainpool
@@ -331,8 +331,8 @@ ML-DSA-44 issuers, each checked.
 ## Creating certificates, requests and CRLs
 
 ```goose
-import gslib.crypto.x509.keys;
-import gslib.crypto.x509.create;
+import crypto.x509.keys;
+import crypto.x509.create;
 
 let key = x509::generate_key(x509::KEY_EC_P256);
 var t, ok = x509::template("CN=www.example.com,O=Example", now, now + 90 * 86400);
@@ -516,7 +516,7 @@ SLH-DSA (RFC 9814) is not in CMS yet.
 
 ## Examples
 
-In gslib's `examples/x509/`, run from gslib's top as `goose examples/x509/<name>.goose`
+In `examples/x509/`, run from the repository's top as `goose examples/x509/<name>.goose`
 (or from that folder); each checks its own results.
 
 - `parse_cert.goose`: a PEM chain's certificates taken apart, host matching, and which signed which (`example-chain.pem`, or a file of your own).
@@ -601,7 +601,7 @@ its arguments.
 
   `scripts/check_created.py` also has openssl verify an ML-DSA-65 root's
   ML-DSA-44, ML-DSA-87 and DSA leaves, a DSA root's leaf, and an ML-DSA
-  CSR and CRL, all made here. Go's crypto/x509 verifies the ML-DSA ones
+  CSR and CRL, all made here. Go's x509 verifies the ML-DSA ones
   and reads their keys. openssl also verifies an SLH-DSA-SHAKE-128f
   root's SLH-DSA-SHA2-128f leaf, an SLH-DSA CSR and CRL made here, and
   reads the leaf's PKCS #8 key.

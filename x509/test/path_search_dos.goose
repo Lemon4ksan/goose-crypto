@@ -7,13 +7,13 @@
 // at MAX_CANDIDATE_VISITS candidates in all; a certificate names at most
 // MAX_POLICIES policies, and their duplicates are found in n log n.
 import std;
-import gslib from "../../..";
-import gslib.crypto.x509;
-import gslib.encoding.asn1;
-import gslib.crypto.x509.keys;
-import gslib.crypto.x509.create;
-import gslib.crypto.x509.pool;
-import gslib.crypto.x509.verify;
+import crypto from "../..";
+import crypto.x509;
+import crypto.asn1;
+import crypto.x509.keys;
+import crypto.x509.create;
+import crypto.x509.pool;
+import crypto.x509.verify;
 
 var failures = 0;
 var checks = 0;

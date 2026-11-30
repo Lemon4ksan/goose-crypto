@@ -8,15 +8,15 @@
 //   goose examples/x509/ocsp.goose
 import std;
 import os;
-import gslib from "../..";
-import gslib.crypto.x509;
-import gslib.encoding.asn1;
-import gslib.crypto.bignum;
-import gslib.crypto.x509.keys;
-import gslib.crypto.x509.create;
-import gslib.crypto.x509.verify;
-import gslib.crypto.x509.crl;
-import gslib.crypto.x509.ocsp;
+import crypto from "../..";
+import crypto.x509;
+import crypto.asn1;
+import crypto.bignum;
+import crypto.x509.keys;
+import crypto.x509.create;
+import crypto.x509.verify;
+import crypto.x509.crl;
+import crypto.x509.ocsp;
 
 let DAY: i64 = 86400;
 

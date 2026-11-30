@@ -3,8 +3,8 @@
 // other than ff, integers with redundant leading octets; the same input
 // refused as DER, and BER's indefinite length refused either way.
 import std;
-import gslib from "../../..";
-import gslib.encoding.asn1;
+import crypto from "../..";
+import crypto.asn1;
 
 var failures = 0;
 var checks = 0;

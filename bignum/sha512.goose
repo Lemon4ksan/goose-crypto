@@ -7,8 +7,8 @@
 namespace bignum;
 
 import std;
-import crypto.bignum.sha256;
-import crypto.bignum.cpu;
+import bignum.sha256;
+import bignum.cpu;
 
 struct Sha512 { h: u64[8], buf: u8[128], used: i64, total: u64, outlen: i64 }
 

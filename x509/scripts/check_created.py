@@ -11,7 +11,7 @@ public key must be the one in its certificate; the same for the ML-DSA
 and DSA hierarchy and the SLH-DSA one (root, leaf, CSR, CRL); and the
 rules over a whole path: a CA's key rollover within path length 0 and
 another CA beyond it, a server-only leaf under a client-only CA refused
-for both purposes and under a server-only one accepted. Go's crypto/x509
+for both purposes and under a server-only one accepted. Go's x509
 (tools/govectors `check`) must verify the ML-DSA leaves and read their
 PKCS #8 keys.
 
@@ -33,7 +33,7 @@ def ossl(*a):
 
 def main():
     goose = sys.argv[sys.argv.index("--goose") + 1] if "--goose" in sys.argv else \
-        os.environ.get("GOOSE") or shutil.which("goose") or os.path.join(ROOT, "..", "..", "..", "goose.git", "build", "goose")
+        os.environ.get("GOOSE") or shutil.which("goose") or os.path.join(ROOT, "..", "..", "goose.git", "build", "goose")
     d = tempfile.mkdtemp()
     key = next(l.split()[2] for l in open(os.path.join(ROOT, "test", "vectors", "keys.txt")) if l.split()[1] == "rsa")
     with open(os.path.join(d, "int.der"), "wb") as f:
@@ -118,7 +118,7 @@ def main():
         expect(f"server leaf under a client CA refused as {purpose}", path(purpose, "client_ca.pem", "leaf_disjoint.pem"),
                False, "unsuitable certificate purpose")
     expect("server leaf under a server CA", path("sslserver", "server_ca.pem", "leaf_server_ca.pem"), True)
-    # Go's crypto/x509 too, for the ML-DSA certificates (it checks no DSA signatures).
+    # Go's x509 too, for the ML-DSA certificates (it checks no DSA signatures).
     go = subprocess.run([os.path.join(ROOT, "tools", "govectors.sh"), "check", d], capture_output=True, text=True)
     expect("Go verifies the ML-DSA leaves and reads their keys", go, True, "ok")
     expect("text dump", ossl("x509", "-in", f("int.pem"), "-noout", "-text"), True, "Permitted:")

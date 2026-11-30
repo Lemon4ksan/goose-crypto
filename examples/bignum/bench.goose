@@ -5,8 +5,8 @@
 //   goose build examples/bignum/bench.goose && examples/bignum/bench
 import std;
 import os;
-import gslib from "../..";
-import gslib.crypto.bignum;
+import crypto from "../..";
+import crypto.bignum;
 
 fn random_words(r: rng&, n: i64) -> u64[>..] {
     var out: u64[>..] = [];

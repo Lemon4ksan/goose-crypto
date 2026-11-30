@@ -21,9 +21,9 @@
 namespace bignum;
 
 import std;
-import crypto.bignum.ct;
+import bignum.ct;
 import entropy;
-import crypto.bignum.cpu;
+import bignum.cpu;
 
 struct Fe { v: u64[5] }
 

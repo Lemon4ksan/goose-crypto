@@ -6,11 +6,11 @@
 // server's and a client's certificate; then a signer that fails, a key held
 // elsewhere fed without a signer, and the RSA key exchange left out.
 import std;
-import gslib from "../../..";
-import gslib.crypto.tls;
-import gslib.encoding.asn1;
-import gslib.crypto.x509;
-import gslib.crypto.tls.handshake;
+import crypto from "../..";
+import crypto.tls;
+import crypto.asn1;
+import crypto.x509;
+import crypto.tls.handshake;
 
 var failures = 0;
 var checks = 0;

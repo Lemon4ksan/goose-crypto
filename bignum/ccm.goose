@@ -6,8 +6,8 @@
 namespace bignum;
 
 import std;
-import crypto.bignum.ct;
-import crypto.bignum.aes;
+import bignum.ct;
+import bignum.aes;
 
 // Whether the nonce and tag lengths are CCM's, and a message of n bytes
 // fits the counter the nonce leaves (15 - nonce bytes of it).

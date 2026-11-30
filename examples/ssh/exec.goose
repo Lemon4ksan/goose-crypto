@@ -9,11 +9,11 @@
 //   goose examples/ssh/exec.goose
 
 import std;
-import gslib from "../..";
-import gslib.crypto.ssh;
-import gslib.crypto.ssh.keys;
-import gslib.crypto.ssh.conn;
-import gslib.crypto.x509;
+import crypto from "../..";
+import crypto.ssh;
+import crypto.ssh.keys;
+import crypto.ssh.conn;
+import crypto.x509;
 
 // What the client saw.
 struct Seen { opened: bool, out: u8[..4096], err: u8[..4096], exit: i64, closed: bool }

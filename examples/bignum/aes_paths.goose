@@ -8,11 +8,11 @@
 //   goose examples/aes_paths.goose
 import std;
 import os;
-import gslib from "../..";
-import gslib.crypto.bignum;
-import gslib.crypto.bignum.aes;
-import gslib.crypto.bignum.gcm;
-import gslib.crypto.bignum.cpu;
+import crypto from "../..";
+import crypto.bignum;
+import crypto.bignum.aes;
+import crypto.bignum.gcm;
+import crypto.bignum.cpu;
 
 fn mbps(secs: f64, bytes: i64) -> i64 { (bytes / secs / 1000000.0) as! i64 }
 

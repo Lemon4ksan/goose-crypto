@@ -5,9 +5,9 @@
 // window's digit +-32 or +-1, the reduction mod n (n - 2 to n + 2, 2^256 -
 // 1), and random ones.
 import std;
-import gslib from "../../..";
-import gslib.crypto.bignum;
-import gslib.crypto.bignum.ec;
+import crypto from "../..";
+import crypto.bignum;
+import crypto.bignum.ec;
 
 var failures = 0;
 var checks = 0;

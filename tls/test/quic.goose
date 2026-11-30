@@ -7,11 +7,11 @@
 // parameters or without ALPN, data at the wrong level, a KeyUpdate, a
 // ClientHello with a legacy_session_id, and a client offering no ALPN.
 import std;
-import gslib from "../../..";
-import gslib.crypto.tls;
-import gslib.crypto.x509;
-import gslib.crypto.tls.handshake;
-import gslib.crypto.tls.session;
+import crypto from "../..";
+import crypto.tls;
+import crypto.x509;
+import crypto.tls.handshake;
+import crypto.tls.session;
 
 var failures = 0;
 var checks = 0;

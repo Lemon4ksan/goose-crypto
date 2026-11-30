@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Live TLS 1.3 against Go's crypto/tls (tools/gointerop), over sockets
+"""Live TLS 1.3 against Go's tls (tools/gointerop), over sockets
 on 127.0.0.1, with resumption: this package's client (tools/peer.goose)
 connects twice to a Go server, the second time with the session from the
 first one's ticket; then a Go client with a session cache connects twice to
@@ -255,7 +255,7 @@ def go_client_ech(exe, gobin, kem, groups=(), reject=False, want_group=None):
 
 def main():
     goose = sys.argv[sys.argv.index("--goose") + 1] if "--goose" in sys.argv else \
-        os.environ.get("GOOSE") or shutil.which("goose") or os.path.join(ROOT, "..", "..", "..", "goose.git", "build", "goose")
+        os.environ.get("GOOSE") or shutil.which("goose") or os.path.join(ROOT, "..", "..", "goose.git", "build", "goose")
     tmp = tempfile.mkdtemp()
     exe = os.path.join(tmp, "peer")
     gobin = os.path.join(tmp, "gointerop")

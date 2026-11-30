@@ -9,12 +9,12 @@
 
 import std;
 import os;
-import gslib from "../..";
-import gslib.crypto.ssh;
-import gslib.crypto.ssh.keys;
-import gslib.crypto.ssh.conn;
-import gslib.crypto.ssh.sftp;
-import gslib.crypto.x509;
+import crypto from "../..";
+import crypto.ssh;
+import crypto.ssh.keys;
+import crypto.ssh.conn;
+import crypto.ssh.sftp;
+import crypto.x509;
 
 struct File { path: u8[..256], data: u8[..16384], mtime: u32 }
 

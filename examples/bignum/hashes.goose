@@ -6,17 +6,17 @@
 //   goose examples/bignum/hashes.goose
 import std;
 import os;
-import gslib from "../..";
-import gslib.crypto.bignum;
-import gslib.crypto.bignum.sha256;
-import gslib.crypto.bignum.sha512;
-import gslib.crypto.bignum.sha3;
-import gslib.crypto.bignum.blake2;
-import gslib.crypto.bignum.hmac;
-import gslib.crypto.bignum.md5;
-import gslib.crypto.bignum.sha1;
-import gslib.crypto.bignum.md4;
-import gslib.crypto.bignum.ripemd160;
+import crypto from "../..";
+import crypto.bignum;
+import crypto.bignum.sha256;
+import crypto.bignum.sha512;
+import crypto.bignum.sha3;
+import crypto.bignum.blake2;
+import crypto.bignum.hmac;
+import crypto.bignum.md5;
+import crypto.bignum.sha1;
+import crypto.bignum.md4;
+import crypto.bignum.ripemd160;
 
 fn hex(b: const u8[:]) -> u8[>..] {
     var out: u8[>..] = [];

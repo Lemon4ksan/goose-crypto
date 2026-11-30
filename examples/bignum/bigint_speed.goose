@@ -8,9 +8,9 @@
 //   goose build -o bigint_speed examples/bigint_speed.goose && ./bigint_speed [prefix]
 import std;
 import os;
-import gslib from "../..";
-import gslib.crypto.bignum;
-import gslib.crypto.bignum.mont;
+import crypto from "../..";
+import crypto.bignum;
+import crypto.bignum.mont;
 
 let SECS: f64 = 0.5;
 

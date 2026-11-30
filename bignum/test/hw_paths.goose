@@ -10,16 +10,16 @@
 // the published vectors (aes_vectors, modes_vectors, gcm_vectors,
 // hash_vectors) run on both paths themselves.
 import std;
-import gslib from "../../..";
-import gslib.crypto.bignum;
-import gslib.crypto.bignum.aes;
-import gslib.crypto.bignum.gcm;
-import gslib.crypto.bignum.modes;
-import gslib.crypto.bignum.sha1;
-import gslib.crypto.bignum.sha256;
-import gslib.crypto.bignum.sha512;
-import gslib.crypto.bignum.chacha20;
-import gslib.crypto.bignum.cpu;
+import crypto from "../..";
+import crypto.bignum;
+import crypto.bignum.aes;
+import crypto.bignum.gcm;
+import crypto.bignum.modes;
+import crypto.bignum.sha1;
+import crypto.bignum.sha256;
+import crypto.bignum.sha512;
+import crypto.bignum.chacha20;
+import crypto.bignum.cpu;
 
 var failures = 0;
 var checks = 0;

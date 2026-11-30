@@ -40,12 +40,12 @@
 namespace x509;
 
 import std;
-import crypto.x509;
-import crypto.x509.keys;
-import encoding.asn1;
-import crypto.bignum;
-import crypto.bignum.hmac;
-import crypto.bignum.sha3;
+import x509;
+import x509.keys;
+import asn1;
+import bignum;
+import bignum.hmac;
+import bignum.sha3;
 
 let OID_CMS_DATA: const u8[:] = "1.2.840.113549.1.7.1";
 let OID_CMS_SIGNED_DATA: const u8[:] = "1.2.840.113549.1.7.2";

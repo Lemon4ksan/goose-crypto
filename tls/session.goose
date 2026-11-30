@@ -3,14 +3,14 @@
 // server's NewSessionTicket and offers it in a later ClientHello, as a PSK
 // in TLS 1.3, in session_ticket in TLS 1.2; a server issues tickets that
 // carry its own state sealed under a ticket key, so it remembers nothing
-// (as Go's crypto/tls does). Sessions can be saved as bytes and restored.
+// (as Go's tls does). Sessions can be saved as bytes and restored.
 
 namespace tls;
 
 import std;
-import crypto.tls;
-import crypto.bignum;
-import crypto.bignum.chacha20;
+import tls;
+import bignum;
+import bignum.chacha20;
 
 // Tickets live at most seven days (§4.6.1), and so do sessions.
 let MAX_TICKET_LIFETIME: i64 = 604800;

@@ -18,16 +18,16 @@
 namespace x509;
 
 import std;
-import crypto.x509;
-import encoding.asn1;
-import crypto.bignum;
-import crypto.bignum.ct;
-import crypto.bignum.hmac;
-import crypto.bignum.kdf;
-import crypto.bignum.aes;
-import crypto.bignum.des;
-import crypto.bignum.rc2;
-import crypto.bignum.modes;
+import x509;
+import asn1;
+import bignum;
+import bignum.ct;
+import bignum.hmac;
+import bignum.kdf;
+import bignum.aes;
+import bignum.des;
+import bignum.rc2;
+import bignum.modes;
 import entropy;
 
 let OID_PKCS7_DATA: const u8[:] = "1.2.840.113549.1.7.1";
